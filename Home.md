@@ -4,3 +4,5 @@
 
 
 ***
+Dictionary
+* dictionary of notes 
