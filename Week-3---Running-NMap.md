@@ -12,10 +12,13 @@
 ![image](https://user-images.githubusercontent.com/113852568/190923688-e9618143-7f7b-419c-827c-4027eb7718a1.png)
 
 ### sudo nmap -sT 10.0.16.97
+![image](https://user-images.githubusercontent.com/113852568/190923716-e7567546-f2bc-4bdd-8995-73dce95157bc.png)
 
 ### sudo nmap -sV 10.0.16.97
+![image](https://user-images.githubusercontent.com/113852568/190923739-7101bf65-d8c6-4027-bb59-44129350583b.png)
 
 ### sudo nmap -sA 10.0.16.97
+![image](https://user-images.githubusercontent.com/113852568/190923793-05b04f04-9512-4166-a86c-f8b9c2895bd1.png)
 
 ***
 
