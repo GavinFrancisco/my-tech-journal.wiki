@@ -23,4 +23,4 @@
 # Any problems arise?
 When I first started doing my Nmap scans, I noticed this error messages that I was getting.
 ![image](https://user-images.githubusercontent.com/113852568/190923890-5a4f323a-8e57-4b86-9296-d5a3d56683eb.png)
-Luckly this problem was a very simple fix as I just forgot to run my firewall, as without it I could not access the IP address and scan the ports.
+* Luckly this problem was a very simple fix as I just forgot to run my firewall, as without it I could not access the IP address and scan the ports.
