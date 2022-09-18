@@ -1,1 +1,3 @@
-# Gavin's tech journal
+# Gavin's Tech Journal
+
+## Course Journals
