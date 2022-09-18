@@ -6,8 +6,6 @@
 # What Commands did I use? 
 [Feel Free to watch my video showing off the Nmap scans in "action"](https://www.youtube.com/watch?v=rzHLOBJHhOY)
 
-## Nmap Commands
-
 ### sudo nmap -sS 10.0.16.97
 ![image](https://user-images.githubusercontent.com/113852568/190923688-e9618143-7f7b-419c-827c-4027eb7718a1.png)
 
@@ -23,3 +21,5 @@
 ***
 
 # Any problems arise?
+When I first started doing my Nmap scans, I noticed this error messages that I was getting.
+![image](https://user-images.githubusercontent.com/113852568/190923890-5a4f323a-8e57-4b86-9296-d5a3d56683eb.png)
