@@ -5,4 +5,4 @@
 
 ***
 Dictionary
-* dictionary of notes 
+* [[dictionary of notes]]
