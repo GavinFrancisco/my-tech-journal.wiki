@@ -9,6 +9,7 @@
 ## Nmap Commands
 
 ### sudo nmap -sS 10.0.16.97
+![image](https://user-images.githubusercontent.com/113852568/190923688-e9618143-7f7b-419c-827c-4027eb7718a1.png)
 
 ### sudo nmap -sT 10.0.16.97
 
