@@ -20,3 +20,5 @@
 
 ![image](https://user-images.githubusercontent.com/113852568/191307319-6cb13408-3984-48f6-8e97-5ec42b2ff9c8.png)
 ![image](https://user-images.githubusercontent.com/113852568/191307278-4a568d5b-5dae-49a6-81eb-1f88328b175b.png)
+
+After running the command sudo apt autoremove I got rid of four out of the five packages.
