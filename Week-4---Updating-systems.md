@@ -16,6 +16,7 @@
 ***
 # Any problems arise?
   After finshing the sudo apt upgrade program I decided to run sudo apt update again to show that all my packages had been upgraded. However, upon scanning again I still had five packages left to update. 
+  Once again running the sudo apt upgrade program, the packages remained un-updated. 
 
 ![image](https://user-images.githubusercontent.com/113852568/191307319-6cb13408-3984-48f6-8e97-5ec42b2ff9c8.png)
 ![image](https://user-images.githubusercontent.com/113852568/191307278-4a568d5b-5dae-49a6-81eb-1f88328b175b.png)
