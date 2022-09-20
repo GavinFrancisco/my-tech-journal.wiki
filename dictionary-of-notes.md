@@ -1,5 +1,5 @@
-* [[General Terms]]
+## [[General Terms]]
 
-* [[Windows Commands]]
+## [[Windows Commands]]
 
-* [[Kali Commands]]
+## [[Kali Commands]]
