@@ -2,7 +2,7 @@
 - In today's assignment we are updating our Kali-system with the latest packages.
 ***
 # What commands did I use?
-### Sudo apt update
+### sudo apt update
   This command allows the user to scan for the latest packages from the database that are available for your operating system. As seen in the pictures below, there are over one thousand packages we need to download!
 ![image](https://user-images.githubusercontent.com/113852568/191284237-f54327a8-697d-4836-94c1-e1307360a8a4.png)
 ![image](https://user-images.githubusercontent.com/113852568/191284712-1e840c6f-6bcc-42e4-828b-676146231f35.png)
