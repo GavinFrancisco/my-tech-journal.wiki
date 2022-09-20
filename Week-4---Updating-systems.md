@@ -8,7 +8,9 @@
 ![image](https://user-images.githubusercontent.com/113852568/191284712-1e840c6f-6bcc-42e4-828b-676146231f35.png)
 
 ### sudo apt upgrade
-  This command allows for the newest scanned packages to be downloaded and applied to the operating system, in our case Kali
+  This command allows for the newest scanned packages to be downloaded and applied to the operating system, in our case Kali. In our picture below, we can see that some packages are automatically installed while also displaying what packages will be installed. 
+![image](https://user-images.githubusercontent.com/113852568/191285895-ad2833c7-bc53-48c6-9797-182a67569482.png)
+
 
 
 ***
