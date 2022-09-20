@@ -1,5 +1,5 @@
 # What is this assignment? 
-- In today's assignment we are updating our Kali-system with the latest packages.
+- In today's assignment we are updating our Kali-system with the latest packages. After installing all the packages we are instructed to change our password on our virtual machine. 
 ***
 # What commands did I use?
 ### sudo apt update
