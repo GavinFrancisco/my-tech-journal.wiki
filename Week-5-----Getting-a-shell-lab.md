@@ -16,6 +16,11 @@
 ***
 
 # What were the commands used? Part 2
+- We start this off with Eve running the command `ncat -l 8080 -vv` which allows for Alice to execute the command cmd.exe and push the command prompt over to Eve. Now I have access to Alice's command prompt as seen with the IP address being Alice's
+![image](https://user-images.githubusercontent.com/113852568/193852531-af564119-d32f-4423-a391-09cba62014df.png)
+![image](https://user-images.githubusercontent.com/113852568/193853256-05a6dd22-825b-44e0-8793-941645207029.png)
+
+### Now we will be running some commands to get some data of Alice
 
 
 ***
