@@ -22,6 +22,9 @@
 
 ### Now we will be running some commands to get some data of Alice
 
+- net users
+![image](https://user-images.githubusercontent.com/113852568/193853679-1571451d-a376-48ab-a44c-3f49e4d5303e.png)
+
 
 ***
 
