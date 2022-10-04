@@ -15,6 +15,10 @@
 ![image](https://user-images.githubusercontent.com/113852568/193847675-30e0cc34-471b-477c-9fd7-c7c12e41e96c.png)
 ***
 
+#What were the commands used? Part 2
+
+
+***
 
 
 # What went wrong?
