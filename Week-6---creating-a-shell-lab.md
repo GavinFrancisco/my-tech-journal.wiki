@@ -23,33 +23,29 @@
 ### Now we will be running some commands to get some data of Alice
 
 - `net users`: This allows us to get the list of all local users
-![image](https://user-images.githubusercontent.com/113852568/193854325-1144d1e5-2513-4e9d-9cd0-51ccc646cfcf.png)
 
 - `net view`: Enumerates the other hosts 
 
 - `net user/DOMAIN`: Enumerates users on this domain
 
-- `tasklist /svc`: 
+- `tasklist /svc`: Displays a list of services
 
-- `arp -a`: 
+- `arp -a`: Allows the user to enumerate the internal system without any special tools
 
-- `tasklist/s IP_ADDRESS`:
+- `tasklist/s IP_ADDRESS`: Displays information about the users IP address
 
-- `vmic product get name, version, installlocation`:
+- `vmic product get name, version, installlocation`: Displays the following information, name / version / install location
 
-- `wmic process`: 
+- `wmic process`: Displays running process details
 
-- `wmic os`:
-![image](https://user-images.githubusercontent.com/113852568/193855909-9268accd-9749-41c2-8bdf-88a86f31586b.png)
+- `wmic os`: Displays operating system details
 
-- `wmic useraccount`:
-![image](https://user-images.githubusercontent.com/113852568/193856250-2fe46958-b99a-44f5-bc18-023eea80cd6e.png)
+- `wmic useraccount`: Displays user account details
 
-- `systeminfo`: shows detailed host information
-![image](https://user-images.githubusercontent.com/113852568/193855655-cc4ecd1a-8035-4fde-950b-22d50de80d15.png)
+- `systeminfo`: Shows detailed host information
 
 
 ***
 
-
 # What went wrong?
+- Nothing went wrong for me this time!
