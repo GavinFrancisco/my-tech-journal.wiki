@@ -1,9 +1,9 @@
 # What did we do in this assignment? 
-
+In this lab we pinged websites, found routing paths, and how many IP address are connected to websites
 ***
 
 # Useful commands
-
+`ipconfig` : a basic command allowing the user to check their IP address on their machine
 ***
 
 # Any problems arise
