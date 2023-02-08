@@ -1,5 +1,5 @@
 # What did we do in this assignment? 
-
+In this lab, We pinged local computers and Google to see the ARP broadcast and replies. 
 ***
 # Useful commands
 `arp -a`: Allow for the user to check is they have any ARP cache 
@@ -8,3 +8,4 @@
 
 ***
 # Any problems arise
+No problems happened during this lab  
