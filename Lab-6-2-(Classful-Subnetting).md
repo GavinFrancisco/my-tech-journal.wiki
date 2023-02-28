@@ -7,9 +7,11 @@ In this lab, we set up multiple networks and allowed them to talk to each other.
 - Using a ISR4331 router, go into physical and place a NIM-2T module into the router.
 - Then Make sure the router is on. Do this for how ever many routers you have.
 - After that, you should have new ports called serial 0/1/0 and 0/1/1
-- Select a Serial DCE wire (should look like a red lighting bolt with a timer)
-- Connect this to two routers selecting serial 0/1/0 on both (perferablly)
-- 
+- Select a Serial DCE wire (should look like a red lightning bolt with a timer)
+- Connect this to two routers selecting serial 0/1/0 on both (preferably)
+- Assign them both IPs and subnet masks in the tab
+- Now go into RIP on the same tab and type in your lowest address on the network
+- Now the routers should be able to ping each other
 
 
 
