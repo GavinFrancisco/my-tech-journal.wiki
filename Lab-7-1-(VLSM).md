@@ -8,7 +8,10 @@ In this lab, we figured out how to split up a network, connect machines on diffe
 ### When using RIP in a router
 - It is very important to list every network address connected to the router
 - Also if you are using CIRD below /24, make sure to put your router in RIPv2
-
+### How to get RIPv2
+- Click on RIP in the router
+- Click on the command prompt
+- type version 2
 
 ***
 # Any problems arise
