@@ -27,6 +27,6 @@ In this lab, we set up VLANS for Engineering, Marketing, and Accounting on diffe
 ***
 
 # Any problems arise
-There was only one issue involving the router connecting. When a router has native in, it stops the router from including VLAN tagging. Meaning that drops some VLAN traffic. This is one fix and example below simply just removes the native within the command. Make sure you include the IP address and subnet after too
+There was only one issue involving the router connecting. When a router has native active, it stops the router from including VLAN tagging. Meaning that drops some of the VLAN traffic. This is one fix and example below simply just removes the native within the command. Make sure you include the IP address and subnet after too
 
 ![image](https://user-images.githubusercontent.com/113852568/231214524-4774d354-4938-45d2-8c2b-39aa3e4bea0b.png)
