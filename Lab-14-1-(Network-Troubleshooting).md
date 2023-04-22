@@ -7,7 +7,7 @@ There was many simple issues and others that get over looked a lot for example
 - VLANs being trunked or not
 - IPs and default gateways being correct
 
-Just make sure to double check your work and write down important information with the writing tool in packet tracer
+Just make sure to double check your work and write down important information with the writing tool in packet tracer. As usual, don't be afraid to look back into your old notes, you don't spend all this time writing them for nothing.
 ***
 # Any problems arise
 No problems arose other than the IT people who couldn't set up networks correctly.
