@@ -15,6 +15,8 @@ This command is extremely helpful when it comes to understanding where each pack
 
 ![Screenshot 2023-09-03 5 48 27 PM](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/0a93306f-0abd-4006-ac69-bb5c5846e38d)
 
+## Adding administrative rights to a new user
+
 ## 
 
 
