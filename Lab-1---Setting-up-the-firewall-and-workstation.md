@@ -10,11 +10,16 @@ Configuring the workstation was a lot easier and only required me to revert to a
 ***
 
 # Tech terms
-## Tracert
+## Tracert / Traceroute
+This command is extremely helpful when it comes to understanding where each packet goes in your network. To use the command simply open your command prompt and type `tracert` and then whatever IP address you would like to ping. It will display the information in hops which is a default of 30, but with `/h` you can set any number of hops you like. Below is a screenshot of a three hop ping from my firewall to one of Google's public IPs
+
+![Screenshot 2023-09-03 5 48 27 PM](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/0a93306f-0abd-4006-ac69-bb5c5846e38d)
+
+## 
 
 
 ***
-# Problems that occurred 
+# Problems that occurred and how to fix them
 ### Manually setting an IP on a workstation
 1. Start by making sure you have administrative rights or the password
 2. Go into your ethernet settings and click on change adapter options
