@@ -16,6 +16,7 @@ This command is extremely helpful when it comes to understanding where each pack
 ![Screenshot 2023-09-03 5 48 27 PM](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/0a93306f-0abd-4006-ac69-bb5c5846e38d)
 
 ## Adding administrative rights to a new user
+[How to give administrative rights to a new user](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit#heading=h.guaw6r7wcr5j) was a bit of difficult task for me since it bugged out and ended up denying me all administrative rights to my workstation, causing a full restart on my workstation. The steps however are very easy and simple with the hardest being that you correctly spell the name of the program in the search bar. In the link provided is a step-by-step tutorial on how to add administrative rights via a few steps. 
 
 ## 
 
