@@ -15,10 +15,12 @@ This command is extremely helpful when it comes to understanding where each pack
 
 ![Screenshot 2023-09-03 5 48 27 PM](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/0a93306f-0abd-4006-ac69-bb5c5846e38d)
 
-## Adding administrative rights to a new user
-[How to give administrative rights to a new user](https://docs.google.com/document/d/1mnjUIZ1UqK6Klw2ZKlOs8Gf7nMETFqud6lb-eIyD2HE/edit#heading=h.guaw6r7wcr5j) was a bit of difficult task for me since it bugged out and ended up denying me all administrative rights to my workstation, causing a full restart on my workstation. The steps however are very easy and simple with the hardest being that you correctly spell the name of the program in the search bar. In the link provided is a step-by-step tutorial on how to add administrative rights via a few steps. 
+## Administrative rights
+When having a company you can not just give everyone the power to control everything within your business, it would cause total chaos. So when creating a new user on a network they are default put in their own group called users. When giving out administrative rights it is important to know the person's background and how new they are to the company, as one wrong user having too much power would likely cause any company to collapse. 
 
-## 
+## Pfsense
+Pfsense is a firewall that allows its users to configure and tweak all sorts of modifications within their browsers. We used it to help give our virtual machines internet after a quick and easy step up. It is a very popular option with many users due to it being updated frequently, being open-source code, and being very beginner friendly. 
+[Link to the information above](https://www.zenarmor.com/docs/network-security-tutorials/pfsense#:~:text=pfSense%C2%AE%20software%3F-,%E2%80%8B,on%20the%20same%20physical%20device.)
 
 
 ***
