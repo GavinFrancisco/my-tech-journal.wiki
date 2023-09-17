@@ -13,6 +13,7 @@ When using these commands, type in
 `tail [option] [file]`
 ## touch
 The touch command is used to change or modify a timestamp on a file. This command may be basic but it is useful as it can be used to create a blank file which can be filed later on. Using `touch -c [filename]` checks to see if there is a file already under the name, if not there it is created and saved to the drive. 
+
 [More information here](https://www.ibm.com/docs/pl/aix/7.1?topic=t-touch-command)
 ## man
 The man command is a manual for all Linux commands, allowing you to access or learn commands at any point. Man functions with three possible prompts [`man [option] [selection] [command name]`]. For example: when you type the command `man -f sleep` you will be greeted with 2 different options. You may then choose to type `man 3 sleep` which will you tell more information about the sleep command with the number 3.
