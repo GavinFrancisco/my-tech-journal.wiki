@@ -1,1 +1,1 @@
-balbal
+question 8: process of setting static IP
