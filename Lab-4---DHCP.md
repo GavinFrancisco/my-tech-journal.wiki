@@ -7,7 +7,8 @@ In this lab, we set up our DHCP and showed off its ability to give out IP addres
 ***
 
 # Tech terms
-## 1
+## DHCP handshake
+Discovery, Offer, Request, and ACK
 
 ## 2
 
