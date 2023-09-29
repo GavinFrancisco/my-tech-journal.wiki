@@ -21,7 +21,7 @@
 > Open the app "lusrmgr.msc" add a new account and name it "gavin.francisco-loc". Then click on the name and add it to the administrator's group using WKS01-GAVIN\Administrators, then hit ok and log into that account. 
 * Step 4: You want to set up an IP address for the workstation for the time being and change it later when you set up DHCP. 
 
-## Linux / DHCP
+## Part 3: Linux / DHCP
 
 ***
 
@@ -36,7 +36,7 @@
 > Set a new root password, or don't
 * Step 3: Now try pinging google.com on your WSK01. If that fails try pinging your workstation on the firewall and troubleshoot from there. 
 
-# Part 2: ADD
+## Part 2: ADD
 
 ## Part 3: DHCP finalizing 
 
