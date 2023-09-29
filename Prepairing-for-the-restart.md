@@ -21,7 +21,14 @@
 > Open the app "lusrmgr.msc" add a new account and name it "gavin.francisco-loc". Then click on the name and add it to the administrator's group using WKS01-GAVIN\Administrators, then hit ok and log into that account. 
 * Step 4: You want to set up an IP address for the workstation for the time being and change it later when you set up DHCP. 
 
-## Part 3: Linux / DHCP
+## Part 3: ADD "setup"
+* Step 1: As usual, make sure you are connected to LAN.
+* Step 2: Make sure you create an admin password after signing on and for the product key hit "Do this later"
+
+## Part 4: Linux / DHCP
+* Step 1: Sign in and create a new account since root user and its password is annoying to type a million times.
+> `useradd` for new user. `passwd (user)` to set that password
+* Step 2: For now this is all you really can do so move onto PHASE 2
 
 ***
 
