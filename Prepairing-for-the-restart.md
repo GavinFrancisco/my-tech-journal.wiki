@@ -1,5 +1,42 @@
-# PHASE 1
+# PHASE 1 - creating the accounts
+
+## Firewall
+* Step 1: Make sure your firewall has both network adapters and is connected to both network connections. WAN and LAN
+* Step 2: Next sign on using the default password and start configuring the WAN and LAN. Type option one and set WAN = em0 and LAN = em1. Now start to set them both up by selecting 2
+* Step 3: WAN set up 
+> No DHCP, HTTP for GUI, IPv6
+
+> Set up your IP, upstream gateway, and subnet
+* Step 4: Lan set up
+> No DHCP, IPv6, HTTP, LAN DHCP server
+
+> Set up your IP, upstream gateway, and subnet
+* Step 5: This is a good stopping point since you should wait to create the network after everything is installed. 
+
+## WKS01
+* Step 1: Set your network adapter to the LAN and sign on using the default username and password
+* Step 2: Change the name of the workstation by:
+> Right-clicking on "This PC" in the folder and his properties, then change settings to rename this computer.
+* Step 3: Now let us add an administrative account along with our non-adm account. 
+> Open the app "lusrmgr.msc" add a new account and name it "gavin.francisco-loc". Then click on the name and add it to the administrator's group using WKS01-GAVIN\Administrators, then hit ok and log into that account. 
+* Step 4: You want to set up an IP address for the workstation for the time being and change it later when you set up DHCP. 
+
+## ADD
+
+## Linux / DHCP
 
 ***
 
-# PHASE 2
+# PHASE 2 - creating the network
+## Firewall setup
+* Step 1: Log in to your local adm account in WKS01 go into the browser and type the default gateway. It should be the same default login. 
+* Step 2: Skip over the wizard and leave most of the boxes checked.
+> Hostname: fw1-gavin
+> Domain: gavin.local
+> Primary DNS: 8.8.8.8
+> Configure WAN Interface: Uncheck "block private networks from entering via WAN"
+> Set a new root password, or don't
+* Step 3: Now try pinging google.com on your WSK01. If that fails try pinging your workstation on the firewall and troubleshoot from there. 
+
+## DHCP
+
