@@ -24,6 +24,7 @@
 ## Part 3: ADD "setup"
 * Step 1: As usual, make sure you are connected to LAN.
 * Step 2: Make sure you create an admin password after signing on and for the product key hit "Do this later"
+* Step 3: Configure the ADD server to the correct network connections. Hit yes to discover other devices and rename the system while also making sure the time is correct. 
 
 ## Part 4: Linux / DHCP
 * Step 1: Make sure it it connected to the LAN
@@ -43,8 +44,12 @@
 > Configure WAN Interface: Uncheck "block private networks from entering via WAN"
 > Set a new root password, or don't
 * Step 3: Now try pinging google.com on your WSK01. If that fails try pinging your workstation on the firewall and troubleshoot from there. 
+* Step 4: Once it is set up, login into other VMS and make sure they can all ping each other. 
 
 ## Part 2: ADD
+* Step 1: Promote the server to a domain controller
+* Step 2: 
+Add dhcp01, PTR records
 
 ## Part 3: DHCP finalizing 
 * Step 1: Sign into your account and type the command `sudo yum install dhcp`
