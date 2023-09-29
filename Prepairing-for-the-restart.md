@@ -49,7 +49,19 @@
 * Step 1: Sign into your account and type the command `sudo yum install dhcp`
 * Step 2: Now become root and type the command `vi /etc/dhcp/dhcpd.conf`
 * Step 3: Copy the code below
-` app`
+> subnet (network ID) netmask (subnet of the ID) {
+      
+> (tab) option routers (firewall IP);
+      
+> (tab) option subnet-mask (likely 255.255.255.0);
+      
+> (tab) option domain-name (gavin.local);
+      
+> (tab) option domain-name-server (IP of the domain);
+      
+> (tab) range (start ip) (end ip);
+> }
+
 * Step 4: If all has worked correctly you should now be able to type `systemctl start dhcpd`
 * Step 5: 
 
