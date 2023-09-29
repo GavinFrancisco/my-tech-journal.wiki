@@ -62,6 +62,6 @@
 > (tab) range (start ip) (end ip);
 > }
 
-* Step 4: If all has worked correctly you should now be able to type `systemctl start dhcpd`
+* Step 4: If all has worked correctly you should now be able to type `systemctl start dhcpd` and check on its status using `systemctl status dhcpd`. Lastly, type `systemctl enable dhcpd` 
 * Step 5: 
 
