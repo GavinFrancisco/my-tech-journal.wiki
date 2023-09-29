@@ -26,9 +26,10 @@
 * Step 2: Make sure you create an admin password after signing on and for the product key hit "Do this later"
 
 ## Part 4: Linux / DHCP
-* Step 1: Sign in and create a new account since root user and its password is annoying to type a million times.
+* Step 1: Make sure it it connected to the LAN
+* Step 2: Sign in and create a new account since root user and its password is annoying to type a million times.
 > `useradd` for new user. `passwd (user)` to set that password
-* Step 2: For now this is all you really can do so move onto PHASE 2
+* Step 3: Type in `nmtui` and set all the proper network configurations
 
 ***
 
@@ -63,5 +64,7 @@
 > }
 
 * Step 4: If all has worked correctly you should now be able to type `systemctl start dhcpd` and check on its status using `systemctl status dhcpd`. Lastly, type `systemctl enable dhcpd` 
-* Step 5: 
+* Step 5: Now allow other accounts to use the DHCP by `firewall-cmd --add-srevice=dhcp --permanent`, then `firewall-cmd --reload`, now if you type `firewall-cmd --list-all`. You should see under services that dhcp is there. 
+* Step 6: Go back into your WKS01 and convert the IP address to automatic
+* Step 7: If you use the command `ipconfig /all` you should be able to see the DHCP server and a new IP address. 
 
