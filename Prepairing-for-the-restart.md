@@ -47,9 +47,12 @@
 * Step 4: Once it is set up, login into other VMS and make sure they can all ping each other. 
 
 ## Part 2: ADD
-* Step 1: Promote the server to a domain controller
-* Step 2: 
-Add dhcp01, PTR records
+* Step 1: Go to DNS manager and create a new host for each of the VMS you have.
+* Step 2: Create a new zone in the reverse lookup zone and set the network ID. Then check and uncheck all the "Update PTR Records" in the new hosts you created. 
+* Step 3: Create a new user and give it administrative privileges
+* Step 4: Sign into it on WKS01 and change the preferred DNS server to the IP of the server
+* Step 5: You should be able to ping the firewall and the domain
+* Step 6: Go into control panel, system and security, and then system. Click on change and then set the domain to gavin. If done right you should see your workstation in the Computers folder. 
 
 ## Part 3: DHCP finalizing 
 * Step 1: Sign into your account and type the command `sudo yum install dhcp`
