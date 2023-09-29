@@ -46,4 +46,10 @@
 ## Part 2: ADD
 
 ## Part 3: DHCP finalizing 
+* Step 1: Sign into your account and type the command `sudo yum install dhcp`
+* Step 2: Now become root and type the command `vi /etc/dhcp/dhcpd.conf`
+* Step 3: Copy the code below
+` app`
+* Step 4: If all has worked correctly you should now be able to type `systemctl start dhcpd`
+* Step 5: 
 
