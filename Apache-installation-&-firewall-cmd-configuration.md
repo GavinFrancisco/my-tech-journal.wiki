@@ -1,0 +1,18 @@
+# How to install Apache on your Linux device
+
+***
+
+## What is Apache?
+
+***
+
+## Steps
+
+Step 1: You can either use shh/putty or the Linux terminal and make sure you can sign into an account that can gain admin privileges
+
+Step 2: First gain sudo privileges and add http + https ports to your firewall using the command `firewall-cmd --zone=public --add-service=http --permanent` and `firewall-cmd --zone=public --add-service=https --permanent`. Then check the command worked by first doing `firewall-cmd --reload` to refresh and reboot the firewall then `firewall-cmd --list-all`
+
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/6dc8fe1a-ae4b-44d2-a617-791ac34ab4eb)
+
+
+Step 3: 
