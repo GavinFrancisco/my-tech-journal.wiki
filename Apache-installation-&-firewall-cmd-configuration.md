@@ -3,7 +3,7 @@
 ***
 
 ## What is Apache?
-
+Apache is a free service that allows users to run their web server and tinker via their own download or other third-party downloads. Go to this [link] if you want more information. (https://httpd.apache.org/)
 ***
 
 ## Steps
