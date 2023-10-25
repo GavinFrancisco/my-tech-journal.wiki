@@ -1,4 +1,4 @@
-# How to set up a DHCP server on FS02
+# How to set up a DHCP server on FS02 - IN POWERSHELL!!!
 1. Step one is to get into powershell by simply typing `powershell` into the command line
 
 2. Now we need to install DHCP using `Install-WindowsFeature DHCP -IncludeManagementTools`
@@ -22,4 +22,5 @@
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/4f63227b-5699-4d76-93f7-997508fe8fdc)
 
 
-7. Now if everything is correct 
+7. Now if everything is correct you can go to the device you saved that IP for and you should have everything all set!
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/08575b84-8bb2-4a48-9690-42bb626d804e)
