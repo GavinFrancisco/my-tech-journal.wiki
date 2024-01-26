@@ -11,7 +11,7 @@ So with our [[Fw01 - Firewall]] turned on and set with correct connections on bo
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/7fe3c841-e59e-4a15-82d9-f07f78773ce3)
 
 ## Step two: Configuring AD and Mgmt
-Our [[AD01 - Active directory]] has been changed a bit and only functions by command line
+Our [[AD01 - Active directory]] has been changed a bit and only functions by command line. Use the `sconfig` command to enter IP configuration 
 
 ## Step three: Creating and joining the domain
 
