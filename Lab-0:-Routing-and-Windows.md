@@ -7,6 +7,7 @@ In this lab, we focused on the set up of Virtual Machines as we got new boxes an
 When creating your network again, its important to start off in steps, mainly starting with basics and then moving into more complicated topics. For instance, we start off by getting internet connection and giving the virtual machines IPs and connections. 
 
 So with our [[Fw01 - Firewall]] turned on and set with correct connections on both WAN and LAN, we move to [[wks01 - Work station one]] and then give its proper settings. Now that its set up correct, we can move on to setting up pfSense on wks01 by typing in our firewall IP to connect to its pfsense. After a few simple clicks, we now have internet access. 
+
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/7fe3c841-e59e-4a15-82d9-f07f78773ce3)
 
 ## Step two: Configuring AD and Mgmt
