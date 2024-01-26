@@ -11,8 +11,9 @@ So with our [[Fw01 - Firewall]] turned on and set with correct connections on bo
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/7fe3c841-e59e-4a15-82d9-f07f78773ce3)
 
 ## Step two: Configuring AD and Mgmt
-Our [[AD01 - Active directory]] has been changed a bit and only functions by command line. Use the `sconfig` command to enter IP configuration 
+Our [[AD01 - Active directory]] has been changed a bit and only functions by command line. Use the `sconfig` command to enter IP configuration and since its command line only, we need to install our forest manually. Enter in powershell with the `powershell` command, now type `Install-WindowsFeature AD-Domain-Services -IncludemanagementTools`. This gives us Active Directory powers! So now we can install our forest using `Install-ADDSForest -DomainName "your domain name here"`(Note you do not need the "" marks). After a few seconds of downloading, it should reset and now our forest has been created. 
 
+Now we move on to our [[mgmt01 - Management]]
 ## Step three: Creating and joining the domain
 
 ***
