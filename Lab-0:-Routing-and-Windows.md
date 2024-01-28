@@ -8,7 +8,9 @@ When creating your network again, it's important to start off in steps, mainly s
 
 So with our [[Fw01 - Firewall]] turned on and set with correct connections on both WAN and LAN, we move to [[wks01 - Work station one]] and then give its proper settings. Now that it's set up correct, we can move on to setting up pfSense on wks01 by typing in our firewall IP to connect to its pfsense. After a few simple clicks, we now have internet access. 
 
-![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/7fe3c841-e59e-4a15-82d9-f07f78773ce3)
+<p align="center">
+  <img width="460" height="300" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/7fe3c841-e59e-4a15-82d9-f07f78773ce3">
+</p>
 
 ## Step two: Configuring AD and Mgmt
 Our [[AD01 - Active directory]] has been changed a bit and only functions by command line. Use the `sconfig` command to enter IP configuration and since it's command line only, we need to install our forest manually. Enter in PowerShell with the `powershell` command, now type `Install-WindowsFeature AD-Domain-Services -IncludemanagementTools`. This gives us Active Directory powers! So now we can install our forest using `Install-ADDSForest -DomainName "your domain name here"`(Note you do not need the "" marks). After a few seconds of downloading, it should reset and now our forest has been created. 
@@ -18,7 +20,10 @@ Now we move on to our [[mgmt01 - Management]] in which is very similar to settin
 ## Step three: Creating and joining the domain
 For starters, remember at around midnight on Friday that you need to disable firewall rules... so do that first on wks01. Now it should be able to talk on our network. Once that is good, you need to change your DNS off the firewall IP and move it to the AD01 IP. Once this is set up, you can now join the domain through a similar process of changing the name of the computer. If it works, you should see a screen like the one below. 
 
-![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/67e2052a-89db-42a0-aab0-1b2ef7e6588a)
+<p align="center">
+  <img width="460" height="300" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/67e2052a-89db-42a0-aab0-1b2ef7e6588a">
+</p>
+
 
 ***
 
