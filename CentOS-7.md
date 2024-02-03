@@ -1,5 +1,6 @@
 # Network editing
-- `nmtui`
+`nmtui`
+- Use this in the actual box since it will likely crash or not work in ssh or putty
 
 # Commands for creating and adding users to a group
 `usermod -aG (group) (user)` 
