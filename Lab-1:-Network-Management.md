@@ -27,16 +27,20 @@ There are a lot of steps to setting up [[nmon01]] that we need to go over first.
 
 ## SNMP use
 Now using PUTTY, we can remote into both nmon and web01 and install SNMP using the command `sudo yum install net-snmp-utils net-snmp`. 
-
-![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/88f9b8d8-3b80-4aee-a3ed-5619258249f4)
-
+<p align = "center">
+  <img src = "https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/88f9b8d8-3b80-4aee-a3ed-5619258249f4">
+</p>
 Once we can use it on nmon, we head over to web01 (in PUTTY of course) and change our snmpd.conf file. Simply create a backup of the original file and then recreate it with a blank one under the same name, now copy the picture below into that new file. 
 
-![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/5414a1ab-0023-421d-874a-9ecde26221bd)
+<p align = "center">
+  <img src = "https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/5414a1ab-0023-421d-874a-9ecde26221bd">
+</p>
 
 Now with this possible, restart the snmp.conf file and go back into nmon, you should be able to run an nslookup against web01 and get a response. Then run `snmpwalk -Os -c SYS265 -v2c web01-gavin system` and see the command running successfully. 
 
-![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/fd67ca74-c8d6-4f4a-ae06-b5d337085de9)
+<p align = "center">
+  <img src = "https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/fd67ca74-c8d6-4f4a-ae06-b5d337085de9">
+</p>
 
 ***
 
