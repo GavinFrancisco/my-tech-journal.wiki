@@ -24,7 +24,7 @@ Lastly, just restart SNMP by hitting the red refresh on the upper right side of 
 
 # Setting up Nmon
 There are a lot of steps to setting up [[nmon01]] that we need to go over first. 
-
+[[Securing SSH on Linux]]
 ***
 
 # Tech Terms
