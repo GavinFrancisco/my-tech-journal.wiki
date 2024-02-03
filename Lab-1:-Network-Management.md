@@ -11,8 +11,8 @@ For starters, we have two new virtual machines to play with. [[web01 - Web serve
 Log onto wks01 to access pfsense, then sign in. Now click on the three bars to create a drop down menu and select services, then scroll down till you see SNMP. 
 
 <p>
-  <img width="400" height="300" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/ce476460-3fee-4370-9099-0391ca787eee">
-  <img width="400" height="300" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/969ba2f2-b8d6-4640-8013-868dbec81f38">
+  <img width="460" height="300" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/ce476460-3fee-4370-9099-0391ca787eee">
+  <img width="460" height="300" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/969ba2f2-b8d6-4640-8013-868dbec81f38">
 </p>
 
 
