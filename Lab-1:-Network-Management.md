@@ -8,12 +8,20 @@ In this lab,
 For starters, we have two new virtual machines to play with. [[web01 - Web server]] and [[nmon01]], for now we only need to set up web01 with the basics so it can talk across the network. Once we do a couple tests we can move on to the first actual part of the lab, setting up SNMP Daemon
 
 ## SNMP DAEMON
-Log onto wks01 to access pfsense, then sign in. Now click on the three bars to create a drop down menu and select services, then scroll down till you see SNMP. 
+Log onto wks01 to access pfsense, then sign in. Now click on the three bars to create a drop down menu and select services, then scroll down till you see SNMP. Once here we simply need to enable it, set the system location and contact, the community string, and lastly setting the interface binding to LAN
 
 <p>
   <img width="430" height="300" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/ce476460-3fee-4370-9099-0391ca787eee">
   <img width="430" height="300" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/969ba2f2-b8d6-4640-8013-868dbec81f38">
 </p>
+
+Lastly just restart SNMP by hitting the red refresh on the upper right side of the page. 
+
+<p>
+  <img width="100" height="50" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/4757359b-0320-4109-b23a-e77f0523faef">
+  <img width="400" height="50" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/45d370c3-176c-4ec7-9383-5bddd510d328">
+</p>
+
 
 
 ***
