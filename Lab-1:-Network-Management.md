@@ -22,9 +22,11 @@ Lastly, just restart SNMP by hitting the red refresh on the upper right side of 
   <img width="400" height="50" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/45d370c3-176c-4ec7-9383-5bddd510d328">
 </p>
 
-# Setting up Nmon
-There are a lot of steps to setting up [[nmon01]] that we need to go over first. 
-[[Securing SSH on Linux]]
+## Setting up Nmon
+There are a lot of steps to setting up [[nmon01]] that we need to go over first. We need to to edit its connections via `nmtui` and set those proper connections. Now using the [[Securing SSH on Linux]], we can disable the root login on ssh for some protection. Lastly we install PUTTY on [[mgmt01 - Management]] so we can remotely access the box. 
+
+## SNMP use
+Now using PUTTY, we can remote into both nmon and web01 and install SNMP using the command `sudo yum install net-snmp-utils net-snmp`. 
 ***
 
 # Tech Terms
