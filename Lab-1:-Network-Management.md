@@ -28,6 +28,10 @@ There are a lot of steps to setting up [[nmon01]] that we need to go over first.
 ## SNMP use
 Now using PUTTY, we can remote into both nmon and web01 and install SNMP using the command `sudo yum install net-snmp-utils net-snmp`. 
 
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/88f9b8d8-3b80-4aee-a3ed-5619258249f4)
+
+Once we can use it on nmon, we head over to web01 (in PUTTY of course) and change our snmpd.conf file. Simply create a backup of the original file and then recreate it with a blank one under the same name, now copy the picture below into that new file. 
+
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/8dcf0e46-291a-434b-ac02-aa099cd1ae3d)
 
 
