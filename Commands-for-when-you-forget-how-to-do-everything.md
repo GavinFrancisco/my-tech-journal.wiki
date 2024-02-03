@@ -1,2 +1,2 @@
-* [[Centos 7]]
+* [[CentOS 7]]
 * [[Windows]]
