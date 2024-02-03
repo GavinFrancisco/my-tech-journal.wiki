@@ -15,14 +15,15 @@ Log onto wks01 to access pfsense, then sign in. Now click on the three bars to c
   <img width="430" height="300" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/969ba2f2-b8d6-4640-8013-868dbec81f38">
 </p>
 
-Lastly just restart SNMP by hitting the red refresh on the upper right side of the page. 
+Lastly, just restart SNMP by hitting the red refresh on the upper right side of the page. 
 
 <p>
   <img width="100" height="50" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/4757359b-0320-4109-b23a-e77f0523faef">
   <img width="400" height="50" src="https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/45d370c3-176c-4ec7-9383-5bddd510d328">
 </p>
 
-
+# Setting up Nmon
+There are a lot of steps to setting up [[nmon01]] that we need to go over first. 
 
 ***
 
