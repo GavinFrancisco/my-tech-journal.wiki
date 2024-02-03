@@ -1,1 +1,4 @@
 # IP Configurations
+- IPv4: 10.0.5.10
+- Subnet Mask: 255.255.255.0
+- Default Gateway: 10.0.5.2
