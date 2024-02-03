@@ -42,3 +42,12 @@ Once we can use it on nmon, we head over to web01 (in PUTTY of course) and chang
 ***
 
 # Problems and Solutions
+
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/2ee03540-e1ee-4a54-add4-e40653b4994e)
+- This error to me is a little strange and I can't say I have a 100% solution fix. I believe two issues happened that caused this error to prock.
+## Trouble shooting done: 
+- For starters, it is almost impossible to tell apart a lower case l and 1 in centos7... So switching between the two and testing it proved to be little but helpful, I believe it is a 1 not an l. 
+- Next I kept looking for a spelling error and eventually did find one which I believe was the cause of my error. 
+## Solution/fix/workaround:
+- First: In my /etc/snmp/snmpd.conf file, there was a spelling error of include instead of included
+- Second: Instead of restarting my service, I kept reenabling it and starting it, effetely doing nothing and still giving me the same issue. 
