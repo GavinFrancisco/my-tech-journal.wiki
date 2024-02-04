@@ -47,7 +47,11 @@ Now we need to set up SNMP on our other boxes this time through the use of serve
 1. manage -> add roles and features -> select ad01 -> features -> SNMP Service and SNMP WMI Provider
 2. manage -> add roles and features -> select mgmt01 -> features -> SNMP Service and SNMP WMI Provider
 
-Now that this we done, we need to focus on the next step of "fixing" some firewall rules so we can connect remotely to our AD01 server. Do this by 
+Now that this we done, we need to focus on the next step of "fixing" some firewall rules so we can connect remotely to our AD01 server. Do this by writing the command `Set-NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True` Now if we go back to Server manager -> All servers -> Right click on AD01 -> Computer Management 
+
+Now in Computer manager, go to Services and Applications -> Services -> SNMP Service -> right click to get to properties and then security then make the change below. Then restart it
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/199d08ac-f13c-4c1d-8cfb-a9e81266b8cf)
+
 ***
 
 # Tech Terms
