@@ -42,6 +42,12 @@ Now with this possible, restart the snmp.conf file and go back into nmon, you sh
   <img src = "https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/fd67ca74-c8d6-4f4a-ae06-b5d337085de9">
 </p>
 
+## SNMP on AD01 (technically mgmt01)
+Now we need to set up SNMP on our other boxes this time through the use of server manager. This is simple as we go into 
+1. manage -> add roles and features -> select ad01 -> features -> SNMP Service and SNMP WMI Provider
+2. manage -> add roles and features -> select mgmt01 -> features -> SNMP Service and SNMP WMI Provider
+
+Now that this we done, we need to focus on the next step of "fixing" some firewall rules so we can connect remotely to our AD01 server. Do this by 
 ***
 
 # Tech Terms
