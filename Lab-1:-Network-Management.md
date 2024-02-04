@@ -1,5 +1,5 @@
 # Lab Description
-In this lab, 
+In this lab, we set up SNMP Daemon on multiple systems and used it across multiple Virtual Machines
 ***
 
 # Working Notes
@@ -68,21 +68,29 @@ Now that we have everything set up, we can use `tcpdump` to show network dumping
 
 # Tech Terms
 
-## TCP Dumping
+_TCPdump_ 
+- Tcpdump is a great way to monitor traffic across a network and it is a great way to troubleshoot issues when and even before they arise. The best part is that you can monitor the traffic on specific ports, IP addresses, and even certain protocols. As seen in this lab, it allows us to monitor and inspect the packets being sent. Right now this command would be useful in my up-and-coming group project as monitoring where issues are and making sure everything is sent right is always an important step in the cyber world. 
 
-## SNMP
+[Source for TCPdump](https://www.knowledgehut.com/blog/security/tcpdump#how-tcpdump-works-in-cyber-security?%C2%A0)
 
-## SSH vs PUTTY
+_SNMP_
+- A simple network management protocol or SNMP is similar in the functionality of TCPdump as it is another important way to monitor traffic over your network. The nice thing about SNMP is that it can function using different commands so it can monitor if a network is using too much data and it can request and send out certain variables you are looking for. Using it with TCPdump is a good combo for making sure everything in your network is running smoothly and allows you to see any problems as they arise. 
 
+[Source for SNMP](https://www.thousandeyes.com/learning/techtorials/snmp-simple-network-management-protocol#:~:text=Simple%20Network%20Management%20Protocol%20(SNMP,devices%20in%20Internet%20Protocol%20networks.))
+
+_SSH vs PUTTY_
+- A lot of times (and especially during this lab), I question whether I should PUTTY or SSH into another virtual machine. A lot of the time they seem rather similar with PUTTY having a more graphical interface than SSH but SSH allows you to create keys and use them instead of logging in every time. Doing some research, it does appear that both are very similar in cause but have just a few differences that might make their users sway towards one or another. PUTTY is much more user-friendly and made for beginners, as its got a nice little interface and does a lot of the connecting for you instead of having to type the long command every time. SSH however open-source and gives the user tons more creativity and flexibility when doing anything, however, SSH is more going to be used by people who have a lot of experience in the command line. For now, I would stick to PUTTY as I am not a cyber tech genius yet, but I am sure one day I will start using SSH more. 
+
+[Source for SSH vs PUTTY](https://stackshare.io/stackups/openssh-vs-putty)
 ***
 
 # Problems and Solutions
 
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/2ee03540-e1ee-4a54-add4-e40653b4994e)
-- This error to me is a little strange and I can't say I have a 100% solution fix. I believe two issues happened that caused this error to prock.
-## Trouble shooting done: 
-- For starters, it is almost impossible to tell apart a lower case l and 1 in centos7... So switching between the two and testing it proved to be little but helpful, I believe it is a 1 not an l. 
-- Next I kept looking for a spelling error and eventually did find one which I believe was the cause of my error. 
+- This error to me is a little strange and I can't say I have a 100% solution fix. I believe two issues happened that caused this error to occur.
+## Troubleshooting done: 
+- For starters, it is almost impossible to tell apart a lowercase l and 1 in centos7... So switching between the two and testing it proved to be little but helpful, I believe it is a 1, not an l. 
+- Next, I kept looking for a spelling error and eventually did find one which I believe was the cause of my error. 
 ## Solution/fix/workaround:
 - First: In my /etc/snmp/snmpd.conf file, there was a spelling error of include instead of included
-- Second: Instead of restarting my service, I kept reenabling it and starting it, effetely doing nothing and still giving me the same issue. 
+- Second: Instead of restarting my service, I kept reenabling it and starting it, effectively doing nothing and still giving me the same issue. 
