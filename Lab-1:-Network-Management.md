@@ -68,6 +68,12 @@ Now that we have everything set up, we can use `tcpdump` to show network dumping
 
 # Tech Terms
 
+## TCP Dumping
+
+## SNMP
+
+## SSH vs PUTTY
+
 ***
 
 # Problems and Solutions
