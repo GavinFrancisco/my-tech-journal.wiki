@@ -4,6 +4,10 @@
 
 # Working Notes
 
+## Preset up
+As with every new box, we need to set it up so it can function with our other boxes. Because we are using Ubuntu, I need to take new notes and research about setting it up with the standard IPs, default gateway, DNS server, disabling root, and also adding a new super user. All this can be found in the [[Ubuntu]] commands section. 
+
+
 ***
 
 # Tech Terms
