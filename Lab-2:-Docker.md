@@ -1,5 +1,5 @@
 # Lab Description
-
+In this lab, we are givin a new Ubuntu box that we will use to install and run docker on. 
 ***
 
 # Working Notes
