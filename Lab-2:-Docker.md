@@ -39,3 +39,4 @@ As with every new box, we need to set it up so it can function with our other bo
 
 # Problems and Solutions
 -  Remembering to include sudo since I am in a basic user. 
+-  docker-compose.yml is very annoying with its spacing...
