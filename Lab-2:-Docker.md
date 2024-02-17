@@ -1,13 +1,15 @@
 # Lab Description
-In this lab, we are givin a new Ubuntu box that we will use to install and run docker on. 
+In this lab, we are given a new Ubuntu box that we will use to install and run docker on. 
 ***
 
 # Working Notes
 
 ## Preset up
-As with every new box, we need to set it up so it can function with our other boxes. Because we are using Ubuntu, I need to take new notes and research about setting it up with the standard IPs, default gateway, DNS server, host naming, disabling root, and also adding a new super user. All this can be found in the [[Ubuntu]] commands section. 
+As with every new box, we need to set it up so it can function with our other boxes. Because we are using Ubuntu, I need to take new notes and research about setting it up with the standard IPs, default gateway, DNS server, host naming, disabling root, and also adding a new superuser. All this can be found in the [[Ubuntu]] commands section. 
 
 ## Installing Docker
+
+Now that our docker box is up and running we need to actually get docker working by installing it first. Running the commands below will allow you to install docker.
 
 `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
 
@@ -17,15 +19,24 @@ As with every new box, we need to set it up so it can function with our other bo
 
 `sudo apt install docker-ce` 
 
+Now that it is installed, we can do a test by running `sudo docker run hello-world`. This will pull a simple docker image called hello-world and print a simple message out to the screen as seen below.
+
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/4bb27664-9734-471a-86d8-880862191ddc)
+
 
 ## Docker Compose
+
+Now that docker is installed, we can install docker-compose which is mainly used for creating and running multiple containers. 
 
 `sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
 
 `sudo chmod +x /usr/local/bin/docker-compose`
 
+Now check that it is installed by running the command below and seeing the version
+
 `docker-compose --version`
 
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/9a3f5a8d-47bc-4f87-93aa-6bfcdb13f699)
 
 
 ***
@@ -38,5 +49,7 @@ As with every new box, we need to set it up so it can function with our other bo
 ***
 
 # Problems and Solutions
--  Remembering to include sudo since I am in a basic user. 
--  docker-compose.yml is very annoying with its spacing...
+- docker-compose.yml is very annoying with its spacing... so don't rely on copy and paste to fix it for you, just do simple spacing and keep it consistent. 
+- For example: one space for db and WordPress, then two spaces for everything in them, then lastly 3 spaces for internal data (like for volumes or environment.)
+
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/106d0d54-f2c5-49fa-9e41-b908638eba91)
