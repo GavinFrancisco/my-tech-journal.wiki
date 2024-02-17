@@ -26,6 +26,8 @@ As with every new box, we need to set it up so it can function with our other bo
 
 `docker-compose --version`
 
+
+
 ***
 
 # Tech Terms
@@ -36,4 +38,4 @@ As with every new box, we need to set it up so it can function with our other bo
 ***
 
 # Problems and Solutions
-- tired :(
+-  Remembering to include sudo since I am in a basic user. 
