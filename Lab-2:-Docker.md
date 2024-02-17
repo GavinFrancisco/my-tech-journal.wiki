@@ -39,6 +39,12 @@ Now check that it is installed by running the command below and seeing the versi
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/9a3f5a8d-47bc-4f87-93aa-6bfcdb13f699)
 
 
+## Setting up an image
+
+Now we get into the fun stuff in which we will create a docker-compose.yml file in order to set up a WordPress website.
+
+
+
 ***
 
 # Tech Terms
