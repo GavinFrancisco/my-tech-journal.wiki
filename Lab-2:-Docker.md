@@ -83,5 +83,6 @@ Now that you are in, try creating a test page by hitting the plus and then Page.
 # Problems and Solutions
 - docker-compose.yml is very annoying with its spacing... so don't rely on copy and paste to fix it for you, just do simple spacing and keep it consistent. 
 - For example: one space for db and WordPress, then two spaces for everything in them, then lastly 3 spaces for internal data (like for volumes or environment.)
+- You are not creating a new user here, you are using the same one as before so include the data you created above when it asks for anything about a user / password or the database name.
 
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/106d0d54-f2c5-49fa-9e41-b908638eba91)
