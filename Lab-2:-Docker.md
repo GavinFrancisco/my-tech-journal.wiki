@@ -56,11 +56,14 @@ Now we need to create the file in order for our WordPress to run using the comma
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/d2ca9d31-4edf-41cc-9cdb-1f7431bd1a44)
 
 
-Now go to http://(IP or hostname):80 to access the WordPress. 
+Now go to http://(IP or hostname):80 to access the WordPress. It will ask for some basic setup and then prompt you to log in. Once logged in you should see the home screen. 
 
-Feel free to check for any errors by running the `docker-compose up` command. This will show every step the system takes to run the box and is very helpful for troubleshooting. 
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/2304aa3b-d171-438b-9f2d-38fea22e8dc0)
 
-Remember also to shut down any images running with the command `docker-compose down`
+Now that you are in, try creating a test page by hitting the plus and then Page. Have some fun with it and then publish it! This is mine below, plain but simple :)
+
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/e55def28-b7c7-4af5-ae1b-cec6d5a9dc70)
+
 
 ***
 
@@ -70,6 +73,10 @@ Remember also to shut down any images running with the command `docker-compose d
 - some of the frequently used docker commands you have been exposed to. 
 
 `docker ps` 
+
+`docker-compose up` This will show every step the system takes to run the box and is very helpful for troubleshooting. 
+
+`docker-compose down` to shut down any images running with the command 
 
 ***
 
