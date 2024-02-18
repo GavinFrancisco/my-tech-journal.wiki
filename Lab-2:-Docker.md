@@ -68,15 +68,19 @@ Now that you are in, try creating a test page by hitting the plus and then Page.
 ***
 
 # Tech Terms
-- configure networking and netplan on your Ubuntu system.
-- The differences in adding a sudo user as well as 
-- some of the frequently used docker commands you have been exposed to. 
+_Configure networking and netplan on your Ubuntu system_
 
-`docker ps` 
+- Unlike CentOS, we have to edit a file and mainly set the conditionals instead of using GUI. I have some steps laid out within the [[Static IP configuration]], or at least some basic steps to get your system up and running.
 
-`docker-compose up` This will show every step the system takes to run the box and is very helpful for troubleshooting. 
+_The differences in adding a sudo user_
 
-`docker-compose down` to shut down any images running with the command 
+- I do have some notes already in the [[Adding a named user]] part of the [[Ubuntu]] section of my commands section. The only real difference is that we add it to the actual sudo section, not the wheel like in CentOS.
+
+_some of the frequently used docker commands_
+
+- `docker ps` = Shows every active image you have running
+- `docker-compose up` = Shows every step the system takes to run the box and is very helpful for troubleshooting. 
+- `docker-compose down` = to shut down any images running with the command 
 
 ***
 
