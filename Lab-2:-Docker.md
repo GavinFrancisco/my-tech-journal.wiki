@@ -39,15 +39,26 @@ Now check that it is installed by running the command below and seeing the versi
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/9a3f5a8d-47bc-4f87-93aa-6bfcdb13f699)
 
 
-## Setting up an image
+## Setting up an image to run WordPress
 
 Now we get into the fun stuff in which we will create a docker-compose.yml file in order to set up a WordPress website.
 
 For starters, always make sure to create a new directory for it as it is helpful to keep everything in one area. Use `mkdir wordpress` and `cd wordpress`.
 
+Now install MySQL or MariaDB (I will be using MySQL) for the database of the server. We will run `sudo apt install mysql-server` to get the install working. Once installed, go into MySQL `mysql -u root -p` and then create a database using `CREATE DATABASE (name);`. Now we need to create the user to access the database, do this by `CREATE USER 'username'@'localhost' IDENTIFIED BY 'password';`. Now give the user privileges to that database by running `GRANT ALL PRIVILEGES ON (database name).* TO 'username'@'localhost';`. Now flush those privileges by simply `FLUSH PRIVILEGES;` then exit.
+
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/be8bfb2a-9574-42d0-82b0-bf4716c29a2c)
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/533f1e69-78c6-455f-b32a-1e29e987e208)
 
 
-Feel free to check for any errors by running the `docker-compose up` command. This will show every step the system takes in order to run the box and is very helpful for troubleshooting. 
+Now we need to create the file in order for our WordPress to run using the command `vi docker-compose.yml`. This will create a blank file that we will fill with the data it needs to run. Now this is the easiest part to mess up so take a look at the problems and solution section below for tips. Below is my file 
+
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/d2ca9d31-4edf-41cc-9cdb-1f7431bd1a44)
+
+
+Now go to http://(IP or hostname):80 to access the WordPress. 
+
+Feel free to check for any errors by running the `docker-compose up` command. This will show every step the system takes to run the box and is very helpful for troubleshooting. 
 
 Remember also to shut down any images running with the command `docker-compose down`
 
