@@ -43,7 +43,13 @@ Now check that it is installed by running the command below and seeing the versi
 
 Now we get into the fun stuff in which we will create a docker-compose.yml file in order to set up a WordPress website.
 
+For starters, always make sure to create a new directory for it as it is helpful to keep everything in one area. Use `mkdir wordpress` and `cd wordpress`.
 
+
+
+Feel free to check for any errors by running the `docker-compose up` command. This will show every step the system takes in order to run the box and is very helpful for troubleshooting. 
+
+Remember also to shut down any images running with the command `docker-compose down`
 
 ***
 
@@ -51,6 +57,8 @@ Now we get into the fun stuff in which we will create a docker-compose.yml file 
 - configure networking and netplan on your Ubuntu system.
 - The differences in adding a sudo user as well as 
 - some of the frequently used docker commands you have been exposed to. 
+
+`docker ps` 
 
 ***
 
