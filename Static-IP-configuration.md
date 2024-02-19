@@ -8,6 +8,7 @@
 `sudo -i` (to gain admin privileges for saving the file we will edit)
 
 `vi /etc/netplan/00-installer-config.yaml` (This is not what it will default look like but is very similar in the sense of setting up your network, more just in a text editor)
+
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/68ad32dd-73c5-4528-a815-cb734d706b98)
 
 ## addresses:
