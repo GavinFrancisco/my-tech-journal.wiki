@@ -22,10 +22,10 @@ Now that we actually have a clone of our Repository, we can start adding, commit
 - This is a weirdly important command as if you go down to the Problems and Solutions section, you will that it can define the users as root or unknown. We can fix this by defining usernames and emails with the commands `git config user.email (email)` and `git config user.name (name)`. From my experience, you will need to do this for every new directory created, so before you push the files out ensure they are under the right settings. 
 
 ### push
-- This is the final step before you send everything new added to your clone. This will check the directory created for the clone (in this case my-tech-journal) and transfer everything new over into GitHub. Do this by running "git push". 
+- This is the final step before you send everything new added to your clone. This will check the directory created for the clone (in this case my-tech-journal) and transfer everything new over into GitHub. Do this by running "git push". Do mind that Git might be funky, so you can always `--force` to the end of it
 
 ### pull
-- 
+- Now that there is actual content in your directory, if you follow the steps above on creating a clone of your repository, you can take all the new files and copy them into the directory. Do this will the `git pull`, once again it will ask you for the username and password, do remember to use a token instead of your actual password. 
 
 For more advanced commands, please visit the git man page [here](https://git-scm.com/docs/git)
 
