@@ -10,7 +10,7 @@ Git as mentioned before is probably one of the best tools for a cyber major or a
 
 
 ## Part 2 - The scripting
-The scripting almost sounds like a horror movie... Anyways, 
+_The scripting_ almost sounds like a horror movie... Anyways, 
 ***
 
 # Tech Terms
