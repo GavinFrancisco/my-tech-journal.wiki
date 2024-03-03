@@ -3,19 +3,26 @@ In this lab, we learned the power of GIT and the ability of using our repo in or
 ***
 
 # Working Notes
+This lab was a great intro on how to use GIT and start scripting. Even if there was a lot of research and headaches trying to troubleshoot, this lab was incredibly helpful. Throughout this lab, I ended up doing the later half out of order so I could wrap my head around the importance of transferring scripts and how they work. What's nice now is that I have a better understanding of how GIT works and now I see the importance of writing scripts.
 
+## Part 1 - The Git setup
+Git as mentioned before is probably one of the best tools for a cyber major or any tech major as transferring files and taking notes as been my savior for so many assignments this year. Let's talk about setting up Git on our two machines, [[web01 - Web Server]] and [[docker01]]. The installation is just as simple as `yum install git`. Now we need to take our [code](https://github.com/GavinFrancisco/my-tech-journal) section of the Github Repository and get it into docker01. 
+
+
+## Part 2 - The scripting
+The scripting almost sounds like a horror movie... Anyways, 
 ***
 
 # Tech Terms
 
 _git_
-- notes here
+- Git is an incredible source for creating, sending, and storing code and notes. This is very helpful when transferring code between sources. As seen in this lab, it allowed us to trade files and even share scripts that allowed us to create users with key logins. 
+- 
 
-_ssh_
-- notes here
+_ssh and keys_
+- NEVER POST YOUR PRIVATE KEY!
+- 
 
-_keys_
-- notes here
 ***
 
 # Problems and Solutions
