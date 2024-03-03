@@ -8,8 +8,28 @@ This lab was a great intro on how to use GIT and start scripting. Even if there 
 ## Part 1 - The Git setup
 Git as mentioned before is probably one of the best tools for a cyber major or any tech major as transferring files and taking notes as been my savior for so many assignments this year. Let's talk about setting up Git on our two machines, [[web01 - Web Server]] and [[docker01]]. The installation is just as simple as `yum install git`. Now we need to take our [code](https://github.com/GavinFrancisco/my-tech-journal) section of the Github Repository and get it into docker01. We do this by cloning our GitHub with the command `git clone (link to Github)`. For example, mine would be `git clone https://github.com/GavinFrancisco/my-tech-journal`. Do note that you will need to sign in, this will require you to create a token login instead of using your regular password, see the Problems and Solutions below for how to do this. 
 
-Now that we actually have a clone of our Repository, we can start adding, committing, and pushing our code out to our wiki. 
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/23510dc9-290e-4875-923e-759667733f01)
 
+Now that we actually have a clone of our Repository, we can start adding, committing, and pushing our code out to our wiki. Below is some basic commands
+
+### add
+- You must do this as the first step when going to send files back to your directory. This creates a tree (not literal) of all the new files created in the directory of your repository. We used `git add .` as it just creates our tree without anything special. 
+
+### commit
+- Commenting is not always needed but is heavily encouraged. We do this by `git commit -m "Message here"` where the -m is the actual message we wanna leave. 
+
+### naming users and emails
+- This is a weirdly important command as if you go down to the Problems and Solutions section, you will that it can define the users as root or unknown. We can fix this by defining usernames and emails with the commands `git config user.email (email)` and `git config user.name (name)`. From my experience, you will need to do this for every new directory created, so before you push the files out ensure they are under the right settings. 
+
+### push
+- This is the final step before you send everything new added to your clone. This will check the directory created for the clone (in this case my-tech-journal) and transfer everything new over into GitHub. Do this by running "git push". 
+
+### pull
+- 
+
+For more advanced commands, please visit the git man page [here](https://git-scm.com/docs/git)
+
+Now that we are done with some of the basic commands with Git, we can move onto the fun part... _The scripting_
 
 ## Part 2 - The scripting
 _The scripting_ almost sounds like a horror movie... Anyways, 
