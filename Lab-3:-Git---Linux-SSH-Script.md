@@ -6,7 +6,9 @@ In this lab, we learned the power of GIT and the ability of using our repo in or
 This lab was a great intro on how to use GIT and start scripting. Even if there was a lot of research and headaches trying to troubleshoot, this lab was incredibly helpful. Throughout this lab, I ended up doing the later half out of order so I could wrap my head around the importance of transferring scripts and how they work. What's nice now is that I have a better understanding of how GIT works and now I see the importance of writing scripts.
 
 ## Part 1 - The Git setup
-Git as mentioned before is probably one of the best tools for a cyber major or any tech major as transferring files and taking notes as been my savior for so many assignments this year. Let's talk about setting up Git on our two machines, [[web01 - Web Server]] and [[docker01]]. The installation is just as simple as `yum install git`. Now we need to take our [code](https://github.com/GavinFrancisco/my-tech-journal) section of the Github Repository and get it into docker01. 
+Git as mentioned before is probably one of the best tools for a cyber major or any tech major as transferring files and taking notes as been my savior for so many assignments this year. Let's talk about setting up Git on our two machines, [[web01 - Web Server]] and [[docker01]]. The installation is just as simple as `yum install git`. Now we need to take our [code](https://github.com/GavinFrancisco/my-tech-journal) section of the Github Repository and get it into docker01. We do this by cloning our GitHub with the command `git clone (link to Github)`. For example, mine would be `git clone https://github.com/GavinFrancisco/my-tech-journal`. Do note that you will need to sign in, this will require you to create a token login instead of using your regular password, see the Problems and Solutions below for how to do this. 
+
+Now that we actually have a clone of our Repository, we can start adding, committing, and pushing our code out to our wiki. 
 
 
 ## Part 2 - The scripting
