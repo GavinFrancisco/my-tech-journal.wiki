@@ -40,19 +40,30 @@ What's nice too is that this lab reached us about how to use variables and param
 - In the simplest terms, it just holds a piece of data and whenever you call it, it replaces it with the data being held. For example, in the [secure-ssh.sh](https://github.com/GavinFrancisco/my-tech-journal/blob/main/SYS265/linux/centos7/secure-ssh.sh) file, I use a variable called $1 which will take data given to it and store it as $1. 
 
 ### Parameters
-- Similar to coding, this is anything passed to the script that usually gets saved as a variable. In my secure-ssh.sh file above, The $1 is both a variable and parameter, as when you run the file (for example: ./secure-ssh.sh gavintest1) we pass gavintest1 as the parameter and it gets stored into $1 as a variable. So when $1 is called, its really just saying gavintest1
+- Similar to coding, this is anything passed to the script that usually gets saved as a variable. In my secure-ssh.sh file above, The $1 is both a variable and parameter, as when you run the file (for example: ./secure-ssh.sh gavintest1) we pass gavintest1 as the parameter and it gets stored into $1 as a variable. So when $1 is called, it is really just saying gavintest1
 
-***
 
-# Tech Terms
+## What does this [script](https://github.com/GavinFrancisco/my-tech-journal/blob/main/SYS265/linux/centos7/secure-ssh.sh) do?
+The example we will be talking about is creating a user without needing a password to login. We do this by first creating an RSA key pair, meaning we get a private and public key. Word of advice, DON'T SHARE YOUR PRIVATE KEY. We will `git push` our public key over to our repository from web01 so docker01 can use it. Then `git pull` so that we can use the key within our directory. Now that we have access to the public key, let's go line by line and talk about what each line is really doing.
 
-_git_
-- Git is an incredible source for creating, sending, and storing code and notes. This is very helpful when transferring code between sources. As seen in this lab, it allowed us to trade files and even share scripts that allowed us to create users with key logins. 
-- 
+### Line 1
+- We accept whatever parameter was put in and created a new user with a home directory and creating their shell in bin/bash
 
-_ssh and keys_
-- NEVER POST YOUR PRIVATE KEY!
-- 
+### Line 2
+- Now it creates a new directory in our user's home directory called ".ssh"
+
+### Line 3
+- Once the directory is created, it then pulls our public key and places it into a folder called "authortized_keys", this will be created as it does not exist till the file is ran
+
+### Line 4 + 5
+- Now we need to give our new passwordless user the ability to read and access the keys using `chmod`. This gives it full access (Read, write, execute) to the /.ssh directory with `chmod 700`, and Almost full access (read and write) to the /authorized_keys directory with the `chmod 600` command. 
+
+### Line 6
+- Last but not lease, we transfer ownership over to the new user with the `-R` in the `chmod` command.
+
+Now we can test our user and as seen below, gavintest6 as logged in without the need of a password.
+
+![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/a11f67bd-f40f-4c10-977c-6614327a7cbb)
 
 ***
 
