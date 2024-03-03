@@ -32,7 +32,16 @@ For more advanced commands, please visit the git man page [here](https://git-scm
 Now that we are done with some of the basic commands with Git, we can move onto the fun part... _The scripting_
 
 ## Part 2 - The scripting
-_The scripting_ almost sounds like a horror movie... Anyways, 
+_The scripting_ almost sounds like a horror movie... Anyways, scripting is the weird line between coding and not coding, it's like coding but more commanding rather than anything. Besides that, scripting is a very helpful tool and really nice for troubleshooting by showing line by line what went wrong and why. In my case, we needed to create a user that could only log in using RSA keys, my main issue was getting the pathing correct, so when it displayed that the error was an unknown or not found file, it led me to think more that it couldn't access the file from the directory I was in. 
+
+What's nice too is that this lab reached us about how to use variables and parameters. 
+
+### Variables
+- In the simplest terms, it just holds a piece of data and whenever you call it, it replaces it with the data being held. For example, in the [secure-ssh.sh](https://github.com/GavinFrancisco/my-tech-journal/blob/main/SYS265/linux/centos7/secure-ssh.sh) file, I use a variable called $1 which will take data given to it and store it as $1. 
+
+### Parameters
+- Similar to coding, this is anything passed to the script that usually gets saved as a variable. In my secure-ssh.sh file above, The $1 is both a variable and parameter, as when you run the file (for example: ./secure-ssh.sh gavintest1) we pass gavintest1 as the parameter and it gets stored into $1 as a variable. So when $1 is called, its really just saying gavintest1
+
 ***
 
 # Tech Terms
