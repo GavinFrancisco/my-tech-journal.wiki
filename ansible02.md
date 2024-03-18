@@ -3,3 +3,4 @@
 - Subnet Mask: 255.255.255.0
 - Default Gateway: 10.0.5.2
 - DNS Server: 10.0.5.5
+- Hostname: ansible2-gavin
