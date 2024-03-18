@@ -1,5 +1,5 @@
 # Lab Description
-For this lab, we setting up automation on 
+For this lab, we are working with Ansible in order to create and set up our new machines
 ***
 
 # Working Notes
