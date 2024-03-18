@@ -1,3 +1,6 @@
+# RIP
+2024 - March 4th, 2024
+
 # Default login
 - Champuser
 - Ch@mpl@1n!22
