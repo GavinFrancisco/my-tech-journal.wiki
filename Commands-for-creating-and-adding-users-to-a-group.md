@@ -2,7 +2,7 @@
 - Creating and setting the password for the new user
 
 `useradd (name)`
-`passwrd (username created)`
+`passwd (username created)`
 
 
 ***
