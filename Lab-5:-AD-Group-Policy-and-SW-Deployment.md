@@ -3,7 +3,16 @@ For this lab, we focused on group policy between [[wks01 - Work station one]] an
 ***
 
 # Working Notes
+Although this lab was shorter than usual, it was still a great learning point and as always, helped enhance my trouble shooting skills. First things first, I did a bit of scripting in Powershell in order to create an new OU, move objects into it, and then delete the old OU that held them. This is shown with the script code below
 
+```
+New-ADOrganizationalUnit -Name "Software Deploy" -ProtectedFromAccidentalDeletion $False
+Get-ADComputer WKS01-GAVIN | Move-ADObject -TargetPath 'ou=Software Deploy,dc=gavin,dc=local'
+Get-ADUser gavin.francisco | Move-ADObject -TargetPath 'ou=Software Deploy,dc=gavin,dc=local'
+Remove-ADOrganizationalUnit -Identity "ou=Test OU,dc=gavin,dc=local" -Confirm:$False
+```
+
+Now that 
 ***
 
 # Problems and Solutions
