@@ -1,5 +1,5 @@
 # Lab Description
-For this lab, 
+For this lab, we focused on group policy between [[wks01 - Work station one]] and [[mgmt01 - Management]].
 ***
 
 # Working Notes
