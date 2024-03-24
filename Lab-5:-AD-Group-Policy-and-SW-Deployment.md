@@ -12,7 +12,9 @@ Get-ADUser gavin.francisco | Move-ADObject -TargetPath 'ou=Software Deploy,dc=ga
 Remove-ADOrganizationalUnit -Identity "ou=Test OU,dc=gavin,dc=local" -Confirm:$False
 ```
 
-Now that 
+Now that I've hence my PowerShell skills a little, lets focus on group polices next. For starters, I allowed mgmt01-gavin to be a file shared server and created a new shared folder called Software and placed a putty installer into it. Now in wks01-gavin, we can access the file and take a snapshot of it for our deliverable. 
+
+Lastly we created a group policy that would auto install the putty into wks01-gavin. I did this by simply giving mgmt01-gavin group policy permissions. Now going into the group policy section, I created a new rule that stated that putty has to be downloaded on all systems in this group. Doing that, we move back over to wks01-gavin, and use `gpupdate /force` in order to enforce this rules
 ***
 
 # Problems and Solutions
