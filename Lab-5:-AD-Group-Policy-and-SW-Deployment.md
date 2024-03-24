@@ -11,6 +11,7 @@ For this lab,
 - I do not have a current solution for this however, if it is shared then you have access to it. Just simply input the file path
 
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/3a23faae-3dcc-4d77-8b8d-8629c7525928)
+
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/ac24b83f-3239-4ebd-a660-fd469f76f687)
 
 
