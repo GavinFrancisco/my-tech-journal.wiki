@@ -3,7 +3,7 @@
 
 ***
 
-# Class Activies
+# Class Activities
 
 ***
 
