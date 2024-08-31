@@ -3,7 +3,11 @@
 
 ***
 
-# Labs / Activities 
+# Class Activies
+
+***
+
+# Labs
 
 ***
 
