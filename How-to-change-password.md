@@ -1,1 +1,1 @@
-Sudo passwd [username]
+'sudo passwd [username]'
