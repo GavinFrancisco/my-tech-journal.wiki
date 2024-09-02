@@ -3,4 +3,5 @@
 * [[NET-150-02]]
 * [[SYS-255-02]]
 * [[SYS-265-01]]
+* [[[SEC-335-Ethical Hacking]]
 * [[Commands for when you forget how to do everything]]
