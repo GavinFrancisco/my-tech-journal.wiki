@@ -17,7 +17,7 @@ _During out lab, we had to change our original instructions due to Kali having a
 
 <img src="https://github.com/user-attachments/assets/27b001b1-f39d-43c0-9f2d-96895fe76ed4" width="800" height="200">
 
-4. Now go to https://remotedesktop.google.com/u/1/access on another system (sign into the account you did it on) and you should see your machine as listed below
+4. Now go to https://remotedesktop.google.com/u/1/access on another system (sign into the account you did it on) and you should see your machine as listed below. Also it will ask you for a pin to sign in and ensure when you set it up, you write it down somewhere
 
 <img src="https://github.com/user-attachments/assets/9c5014a1-9318-458e-99de-b2d7a748ec5b" width="800" height="200">
 
