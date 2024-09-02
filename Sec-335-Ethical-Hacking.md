@@ -21,6 +21,7 @@
 # Passive Recon / Tools Used
 
 - [[theHarvester]]
+- [[Netcraft.com]]
 - [[Metagoofil]]
 - [[Google hacking resources]]
 - [[How to Google better]]
