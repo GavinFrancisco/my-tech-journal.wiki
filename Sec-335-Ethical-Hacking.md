@@ -8,13 +8,17 @@
 
 - [[Activity 1.1 - Ethical Hacking Discussion]]
 - [[Activity 1.2 - Passive Recon Group Activity]]
+- [[Activity 2.1 - Host discovery]]
+- [[Assignment 1.1 - Rules of Engagement]]
+- [[Assignment 1.2 - Kali VM]]
+
 
 ***
 
 # Labs
 
-- [[Assignment 1.1 - Rules of Engagement]]
-- [[Assignment 1.2 - Kali VM]]
+- [[Lab 2.1 - Port Scanning 1]]
+- [[Lab 2.2 - Port Scanning 2]]
 
 ***
 
