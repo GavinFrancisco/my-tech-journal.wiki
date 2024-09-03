@@ -27,5 +27,8 @@
 - [[theHarvester]]
 - [[Netcraft.com]]
 - [[Metagoofil]]
+- [[nmap]]
+- [[fping]]
+- [[wireshark]]
 - [[Google hacking resources]]
 - [[How to Google better]]
