@@ -32,7 +32,7 @@ for host in $(cat $hostfile); do
   done
 done
 ```
-
+The second part of this lab focused more on using [[wireshark]] and [[nmap]]. The main importance of this second part is learning the difference between using sudo and not for nmap. sudo for nmap uses `-sS` or TCP SYN Stealth and is faster targeting all TCP stacks while without it uses `-sT` which is a TCP Connect scan which replys on raw packets instead.
 
 ***
 
