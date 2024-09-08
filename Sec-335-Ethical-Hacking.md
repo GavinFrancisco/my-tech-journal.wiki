@@ -29,6 +29,7 @@
 - [[Metagoofil]]
 - [[nmap]]
 - [[fping]]
+- [[/dev/tcp]]
 - [[wireshark]]
 - [[Google hacking resources]]
 - [[How to Google better]]
