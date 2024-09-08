@@ -27,6 +27,7 @@
 - [[theHarvester]]
 - [[Netcraft.com]]
 - [[Metagoofil]]
+- [[xfreerdp]]
 - [[nmap]]
 - [[fping]]
 - [[dev/tcp]]
