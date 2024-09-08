@@ -14,7 +14,6 @@ Deliverable 2
 
 ![image](https://github.com/user-attachments/assets/f3d0cc8c-dae7-43a9-865d-2e2af2bd53a2)
 
-![image](https://github.com/user-attachments/assets/0262a58f-c207-4edc-bd51-9fb9ada0c423)
 
 ```
 #!/bin/bash
