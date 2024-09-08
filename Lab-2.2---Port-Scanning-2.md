@@ -1,5 +1,5 @@
 # Lab desciption
-
+In this lab, we focused on targeting our [[Windows01 - Eth Hack]] machines with tools like [[nmap]] and a little bit of [[xfreerdp]].
 ***
 # Working notes
 
