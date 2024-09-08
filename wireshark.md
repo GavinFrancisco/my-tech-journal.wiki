@@ -6,6 +6,8 @@
 
 ## Sorting commands
 
+- `ip.addr=="ip address here"`
+- `tcp.port=="port number"`
 
 ***
 
