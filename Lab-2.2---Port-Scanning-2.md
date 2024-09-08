@@ -14,3 +14,4 @@
 
 ***
 # Trouble shooting / problem solving
+No problems reported! Other than fighting viewportal to work... who would have guessed that working in two virtual machines would be so slow!
