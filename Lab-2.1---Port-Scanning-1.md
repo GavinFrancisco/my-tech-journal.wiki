@@ -1,10 +1,10 @@
 # Lab Description
-In this lab, we started learning about scripting basics, using [[nmap]], and using [[/dev/tcp]] file. 
+In this lab, we started learning about scripting basics, using [[nmap]], and using [[dev/tcp]] file. 
 ***
 
 # Working notes
 
-We started this lab by executing a simple command of `bash -c "echo >/dev/tcp/10.0.5.21/80"` to help us understand and create our own script on using [[/dev/tcp]]. Below is the files used, the out put and lastly the script.
+We started this lab by executing a simple command of `bash -c "echo >/dev/tcp/10.0.5.21/80"` to help us understand and create our own script on using [[dev/tcp]]. Below is the files used, the out put and lastly the script.
 
 Deliverable 2
 
