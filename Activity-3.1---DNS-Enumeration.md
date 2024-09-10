@@ -22,5 +22,19 @@ done
 ```
 
 
+```
+#!/bin/bash
+
+ipnetwork=$1
+dns=$2
+
+echo "Ip resolution for ""$ipnetwork"
+
+for ((i=1;i<255;i++));
+do
+   nslookup $ipnetwork"."$i $dns | grep -i "name"
+done
+```
+
 ***
 # Trouble shooting
