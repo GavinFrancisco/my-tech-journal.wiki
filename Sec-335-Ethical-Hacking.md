@@ -34,5 +34,6 @@
 - [[fping]]
 - [[dev/tcp]]
 - [[wireshark]]
+- [[dns enumeration]]
 - [[Google hacking resources]]
 - [[How to Google better]]
