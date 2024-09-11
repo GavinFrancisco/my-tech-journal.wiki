@@ -17,4 +17,4 @@ Now lastly we can use Grep and awk to sort this data so we can focus on hostname
 
 
 ***
-#Trouble shooting / tricks
+# Trouble shooting / tricks
