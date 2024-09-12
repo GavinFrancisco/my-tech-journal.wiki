@@ -10,9 +10,14 @@
 - [[Activity 1.2 - Passive Recon Group Activity]]
 - [[Activity 2.1 - Host discovery]]
 - [[Activity 3.1 - DNS Enumeration]]
+
+***
+
+# Assignments
+
 - [[Assignment 1.1 - Rules of Engagement]]
 - [[Assignment 1.2 - Kali VM]]
-
+- [[Assignment 3.1 - Powershell and DNS]]
 
 
 ***
