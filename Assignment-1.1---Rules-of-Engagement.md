@@ -1,4 +1,4 @@
-# Lab Description
+# Assignment Description
 - In this lab, we reviewed a NASA pentest document and answered questions following it.
 
 ***
