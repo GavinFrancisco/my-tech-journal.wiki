@@ -10,6 +10,7 @@
 - [[Activity 1.2 - Passive Recon Group Activity]]
 - [[Activity 2.1 - Host discovery]]
 - [[Activity 3.1 - DNS Enumeration]]
+- [[Activity 4.1 - Exploiting cupcake]]
 
 ***
 
