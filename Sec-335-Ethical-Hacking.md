@@ -32,6 +32,7 @@
 
 # Passive Recon / Tools Used
 
+- [[searchsploit]]
 - [[theHarvester]]
 - [[Netcraft.com]]
 - [[Metagoofil]]
