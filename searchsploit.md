@@ -4,6 +4,11 @@
 ***
 # How to use / commands
 
+Below is a test command showing all exploits against Linux Kernal version 2.6
+
+![image](https://github.com/user-attachments/assets/0c63bcbc-89fc-444d-80b1-be2c532b62b2)
+
 
 ***
 # Trouble shooting / tricks
+As a good piece of advice, try not to be too specific when search as many of these exploits work on multiple version. So if you are running kernal 2.6.32 and you search for it, you may get little to no respones as most go accross multiple versions like 2.6.22 - 2.6.37 , so they won't display since its looking for that 32 which isn't displayed.
