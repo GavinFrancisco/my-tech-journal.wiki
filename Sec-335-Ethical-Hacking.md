@@ -37,6 +37,7 @@
 - [[Netcraft.com]]
 - [[Metagoofil]]
 - [[xfreerdp]]
+- [[hydra]]
 - [[nmap]]
 - [[fping]]
 - [[dev/tcp]]
