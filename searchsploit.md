@@ -1,5 +1,5 @@
 # searchsploit - description
-
+searchsploit is basically a pocket version of the [Exploit-db](https://www.exploit-db.com/) in command line as it allows you to search across millions of exploits across all versions. 
 
 ***
 # How to use / commands
