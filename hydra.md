@@ -26,7 +26,6 @@ Below is a screenshot used during [[Activity 4.1 - Exploiting cupcake]] and this
 ### ssh
 - Testing password cracking via ssh
 
-
-
 ***
 # Trouble shooting / tricks
+By default, ssh is disabled in kali linux so trying to use it here will result in errors. Install kali-tweaks using `sudo apt install kali-tweaks` and then `kali-tweaks -h`. Use the arrow keys and space bar to naivage and enter Hardening Settings. Go down and check the SSH Client box. Then hit apply and go down to quit.
