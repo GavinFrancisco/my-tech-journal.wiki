@@ -31,18 +31,20 @@
 
 ***
 
-# Passive Recon / Tools Used
+# Command line Tools Used
 
 - [[searchsploit]]
 - [[theHarvester]]
-- [[Netcraft.com]]
 - [[Metagoofil]]
 - [[xfreerdp]]
 - [[hydra]]
 - [[nmap]]
 - [[fping]]
 - [[dev/tcp]]
+
+# Third party tools
 - [[wireshark]]
+- [[Netcraft.com]]
 - [[dns enumeration]]
 - [[Google hacking resources]]
 - [[How to Google better]]
