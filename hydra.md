@@ -4,7 +4,7 @@ Hydra is a command line tool used for brute force hacking as it can test a passw
 ***
 # How to use / commands
 
-Below is a screenshot used during [[Activity 4.1 - Exploiting cupcake]] and this will help breakdown what the command is doing
+## Below is a screenshot used during [[Activity 4.1 - Exploiting cupcake]] and this will help breakdown what the command is doing
 
 ![image](https://github.com/user-attachments/assets/a93ad232-b2b1-475e-824c-9dbd0da5b076)
 
@@ -25,6 +25,17 @@ Below is a screenshot used during [[Activity 4.1 - Exploiting cupcake]] and this
 
 ### ssh
 - Testing password cracking via ssh
+
+
+***
+
+
+## Below is a screenshot used during [[Lab 5.1 - Password Guessing]] and this will help breakdown what the command is doing
+
+![image](https://github.com/user-attachments/assets/6f0bb344-fb4e-43f5-9cbc-9539b770bafa)
+
+### http-get://(url here)
+This is used for targeting web servers with logins and its very important to make sure you include the full path as if not it won't be able to test logins.
 
 ***
 # Trouble shooting / tricks
