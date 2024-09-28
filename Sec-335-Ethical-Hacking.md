@@ -33,6 +33,8 @@
 
 # Command line Tools Used
 
+- [[cewl]]
+- [[rsmangler]]
 - [[searchsploit]]
 - [[theHarvester]]
 - [[Metagoofil]]
