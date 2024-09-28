@@ -33,6 +33,7 @@
 
 # Command line Tools Used
 
+- [[dirb]]
 - [[cewl]]
 - [[rsmangler]]
 - [[searchsploit]]
