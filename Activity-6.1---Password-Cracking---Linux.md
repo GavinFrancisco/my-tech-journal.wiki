@@ -13,6 +13,11 @@ Now on to the main focus on the lab, salt and cracking these passwords. Salted p
 
 ![image](https://github.com/user-attachments/assets/508d5f13-1d60-4f28-99a4-457a0d4b203a)
 
+Before we start dehashing it, we need to unshadow our file. Simply put we are creating an easier to read password file for our tools to read by putting etc/passwd and etc/shadow together. As seen below, we run `unshadow` and then put our files, then lastly put the output into the file called jtr.txt
+
+![image](https://github.com/user-attachments/assets/53964fef-344d-4366-90ed-c5c316323b35)
+
+
 Now with these files we can start breaking into their hashed passwords using two tools, [[jtr]] and [[hashcat]]. Click on the blue hyper links in order to get a deeper look into what the commands are doing. As seen below, we can de-hash these passwords in order to get their full login information. The first picture shows Jack The Ripper and the second shows hashcat.
 
 ![image](https://github.com/user-attachments/assets/f95e7398-967a-4bd0-a061-2ab925d82148)
