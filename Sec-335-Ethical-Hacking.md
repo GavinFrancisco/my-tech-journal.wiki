@@ -34,6 +34,8 @@
 
 # Command line Tools Used
 
+- [[hashcat]]
+- [[jtr]]
 - [[dirb]]
 - [[cewl]]
 - [[rsmangler]]
