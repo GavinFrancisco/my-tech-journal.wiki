@@ -11,7 +11,7 @@
 - [[Activity 2.1 - Host discovery]]
 - [[Activity 3.1 - DNS Enumeration]]
 - [[Activity 4.1 - Exploiting cupcake]]
-- [[Activity 6.1 Password Cracking - Linux]]
+- [[Activity 6.1 - Password Cracking - Linux]]
 
 ***
 
