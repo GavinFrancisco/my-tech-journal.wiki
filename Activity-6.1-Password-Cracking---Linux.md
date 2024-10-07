@@ -13,9 +13,20 @@ Now on to the main focus on the lab, salt and cracking these passwords. Salted p
 
 ![image](https://github.com/user-attachments/assets/508d5f13-1d60-4f28-99a4-457a0d4b203a)
 
-Now with these files we can start breaking into their hashed passwords using two tools, [[jtr]] and [[hashcat]].
+Now with these files we can start breaking into their hashed passwords using two tools, [[jtr]] and [[hashcat]]. Click on the blue hyper links in order to get a deeper look into what the commands are doing. As seen below, we can de-hash these passwords in order to get their full login information. The first picture shows Jack The Ripper and the second shows hashcat.
 
+![image](https://github.com/user-attachments/assets/f95e7398-967a-4bd0-a061-2ab925d82148)
+
+![image](https://github.com/user-attachments/assets/19e25926-38fd-4400-b4ed-0d04dd54dae0)
+![image](https://github.com/user-attachments/assets/3fd7ac84-7ed4-410e-8964-5e9ae0aa5339)
+
+
+
+You can also do some reverse enginering on the passwords too! Once you have is, you can follow the scamble patterns and run it through python in order to really test if you found the correct password or not.
+
+![image](https://github.com/user-attachments/assets/5c813ea3-140b-4e77-83eb-de351b4d92ea)
 
 
 ***
 # Trouble shooting
+No main problems here, just trying to understand JTR along with making sure I don't test too many passwords at once in order to not crash our VMs
