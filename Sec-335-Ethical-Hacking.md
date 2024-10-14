@@ -29,6 +29,7 @@
 - [[Lab 2.1 - Port Scanning 1]]
 - [[Lab 2.2 - Port Scanning 2]]
 - [[Lab 5.1 - Password Guessing]]
+- [[Lab 7.1 - Exploiting Pippin]]
 
 ***
 
