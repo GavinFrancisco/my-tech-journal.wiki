@@ -28,3 +28,5 @@ hashcat is a dehashing tool
 # Trouble shooting / tricks
 
 Use website is the hashcat hash examples and is very helpful when trying to figure hash codes and what they may look like. https://hashcat.net/wiki/doku.php?id=example_hashes
+
+Make sure that the ending of your hashed do not have a space as this will throw you an error 
