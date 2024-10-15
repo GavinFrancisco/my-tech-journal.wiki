@@ -48,10 +48,6 @@
 - [[hydra]]
 - [[nmap]]
 - [[dns enumeration]]
-- [[fping]]
-- [[dev/tcp]]
-- [[theHarvester]]
-- [[Metagoofil]]
 
 # Third party tools
 - [[wireshark]]
