@@ -14,6 +14,7 @@
 - [[Activity 6.1 - Password Cracking - Linux]]
 - [[Activity 8.1 - Weevely]]
 - [[Activity 8.2 - Reverse Shells]]
+- [[Activity 9.1 - SQLi Review]]
 
 ***
 
@@ -32,11 +33,13 @@
 - [[Lab 2.2 - Port Scanning 2]]
 - [[Lab 5.1 - Password Guessing]]
 - [[Lab 7.1 - Exploiting Pippin]]
+- [[Lab 9.2 - Exploiting Gloin]]
 
 ***
 
 # Command line Tools Used
 
+- [[sqlmap]]
 - [[Weevely]]
 - [[hashcat]]
 - [[jtr]]
