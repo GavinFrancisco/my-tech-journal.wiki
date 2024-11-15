@@ -39,6 +39,7 @@
 
 # Command line Tools Used
 
+- [[suid and world writable hunting]]
 - [[sqlmap]]
 - [[Weevely]]
 - [[hashcat]]
