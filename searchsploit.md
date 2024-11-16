@@ -8,6 +8,9 @@ Below is a test command showing all exploits against Linux Kernal version 2.6
 
 ![image](https://github.com/user-attachments/assets/0c63bcbc-89fc-444d-80b1-be2c532b62b2)
 
+![image](https://github.com/user-attachments/assets/3a381e99-7b66-4aa3-80b4-6c25212d4925)
+
+To get the download link, search the command with `-m`. Then use wget and the link
 
 ***
 # Trouble shooting / tricks
