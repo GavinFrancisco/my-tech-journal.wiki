@@ -34,6 +34,7 @@
 - [[Lab 5.1 - Password Guessing]]
 - [[Lab 7.1 - Exploiting Pippin]]
 - [[Lab 9.2 - Exploiting Gloin]]
+- [[Lab 10.2 - Exploiting Nancurinir]]
 
 ***
 
