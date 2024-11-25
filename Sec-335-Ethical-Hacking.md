@@ -41,7 +41,7 @@
 
 # Command line Tools Used
 
-- [[Metasploit]]
+- [[msfconsole]]
 - [[suid and world writable hunting]]
 - [[sqlmap]]
 - [[Weevely]]
