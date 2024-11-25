@@ -59,5 +59,5 @@
 # Third party tools
 - [[wireshark]]
 - [Netcraft.com](https://addons.mozilla.org/en-US/firefox/addon/netcraft-toolbar/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
-- [[Google hacking resources]]
-- [[How to Google better]]
+- [Exploit DB](https://www.exploit-db.com/)
+- [How to Google better](https://www.freecodecamp.org/news/how-to-google-like-a-pro-10-tips-for-effective-googling/)
