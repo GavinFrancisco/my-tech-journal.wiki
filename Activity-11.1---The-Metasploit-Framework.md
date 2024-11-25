@@ -31,6 +31,25 @@ With this, lets leave and upload our dirty cow in order to create a sudo user na
 
 ## Exploiting Nancurinir 
 
+As mentioned, we don't need to research into these machines since we know how to break into them already. msfconsole has a built in search feature so we don't have to use `find`. We can also select it easier to by just saying `use` and then the number next to the exploit. Also can say `info [number]` to get everything we need to know about the exploit such as its options, what it does, and who created it. 
+
+![image](https://github.com/user-attachments/assets/7d702032-be50-4347-a240-cf9e92c81883)
+
+As per usual, lets set out options and get into the system.
+
+![image](https://github.com/user-attachments/assets/83ef2eea-b61c-4b51-97dd-24e1fdeb117d)
+
+Now in, we can run our python command in order to input /bin/bash into the shell. We will use the came command but call python3 instead.
+
+![image](https://github.com/user-attachments/assets/75266f01-e6a4-4bd8-a36d-4df3840051ec)
+
+With this, we set put a listener on another tab and run a command on our exploited system in order for our other tab to pick it up. AKA we are creating a reverse shell to run commands on it.
+
+![image](https://github.com/user-attachments/assets/8152c87f-0576-4fa5-83a0-e496824d6556)
+
+With that, we can now `su` into gandalf and `sudo -i` in order to gain root privileges. 
+
+![image](https://github.com/user-attachments/assets/6d98db1b-5341-444f-b043-f657d1c689fd)
 
 
 ***
