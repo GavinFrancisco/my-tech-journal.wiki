@@ -15,6 +15,7 @@
 - [[Activity 8.1 - Weevely]]
 - [[Activity 8.2 - Reverse Shells]]
 - [[Activity 9.1 - SQLi Review]]
+- [[Activity 11.1 - The Metasploit Framework]]
 
 ***
 
