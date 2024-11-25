@@ -56,6 +56,6 @@
 
 # Third party tools
 - [[wireshark]]
-- [[Netcraft.com]]
+- [Netcraft.com](https://addons.mozilla.org/en-US/firefox/addon/netcraft-toolbar/?utm_source=addons.mozilla.org&utm_medium=referral&utm_content=search)
 - [[Google hacking resources]]
 - [[How to Google better]]
