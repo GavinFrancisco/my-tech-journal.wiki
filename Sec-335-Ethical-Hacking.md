@@ -24,7 +24,7 @@
 - [[Assignment 1.1 - Rules of Engagement]]
 - [[Assignment 1.2 - Kali VM]]
 - [[Assignment 3.1 - Powershell and DNS]]
-
+- [[Assignment 12.1 - Physical Access]]
 
 ***
 
