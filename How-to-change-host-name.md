@@ -1,4 +1,7 @@
 # How to change host name
+
+`hostnamectl set-hostname "name"`
+
 `vi /etc/hostname` (Literally just change the name in the document...)
 
 ![image](https://github.com/GavinFrancisco/my-tech-journal/assets/113852568/7632f693-4692-4bd0-8946-a07c5daf49d5)
