@@ -5,6 +5,6 @@
 * [[SYS-255-02]]
 * [[SYS-265-01]]
 * [[SEC-335-Ethical Hacking]]
-* [[SE-350 - Enterprise and Network Security Controls]]
+* [[SEC-350 - Enterprise and Network Security Controls]]
 ## Other useful commands
 * [[Commands for when you forget how to do everything]]
