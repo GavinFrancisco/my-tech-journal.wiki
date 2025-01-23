@@ -17,8 +17,8 @@
 ## System Administration
 
 * [SYS-320-Linux/Unix Programming](https://github.com/GavinFrancisco/SYS320)
-* [[SYS-265-01]]
-* [[SYS-255-02]]
+* [SYS-265-System Admin. & Network Services II](https://github.com/GavinFrancisco/my-tech-journal/wiki/SYS-265-01)
+* [SYS-255-Sysadmin & Net Services I](https://github.com/GavinFrancisco/my-tech-journal/wiki/SYS-255-02)
 * [[SYS-140-Systems Fundamentals]]
 
 
