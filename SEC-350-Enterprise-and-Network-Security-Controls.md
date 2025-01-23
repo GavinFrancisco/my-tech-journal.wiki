@@ -12,11 +12,11 @@
 # Assignments
 
 ***
-#Labs
+# Labs
 
--[[Lab 1.1 - Routing and DMZ]]
+- [[Lab 1.1 - Routing and DMZ]]
 
 ***
-#Third Party Tools
+# Third Party Tools
 
 - [[VYOS - Firewall]]
