@@ -19,6 +19,7 @@
 * [SYS-320-Linux/Unix Programming](https://github.com/GavinFrancisco/SYS320)
 * [[SYS-265-01]]
 * [[SYS-255-02]]
+* [[SYS-140-Systems Fundamentals]]
 
 
 
