@@ -1,7 +1,7 @@
 # Gavin's Tech Journal
 ## Course Journals
 * [[SEC-110]]
-* [[NET-150-02]]
+* [NET-150-02-Network Fundamentals](https://github.com/GavinFrancisco/my-tech-journal/wiki/NET-150-02)
 * [[SYS-255-02]]
 * [[SYS-265-01]]
 * [[SEC-335-Ethical Hacking]]
