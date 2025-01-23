@@ -7,6 +7,6 @@
 * [[SEC-335-Ethical Hacking]]
 * [[SEC-350-Enterprise and Network Security Controls]]
 * [SYS-320-Linux/Unix Programming](https://github.com/GavinFrancisco/SYS320)
-* [[NET-330]]
+* [[NET-330-Network Design]]
 ## Other useful commands
 * [[Commands for when you forget how to do everything]]
