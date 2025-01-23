@@ -21,4 +21,7 @@
 
 
 ## Other useful commands
-* [[Commands for when you forget how to do everything]]
+* [[CentOS 7]]
+* [[Windows]]
+* [[Ubuntu]]
+* [[Kali]]
