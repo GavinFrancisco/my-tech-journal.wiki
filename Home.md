@@ -1,5 +1,4 @@
-# Gavin's Tech Journal
-## Course Journals
+# Gavin's Tech Journals
 
 ## Networking
 
@@ -7,7 +6,7 @@
 * [[NET-215-Network Protocols]]
 * [[NET-330-Network Design]]
 
-### Security
+## Security
 
 * [[SEC-110]]
 * [[SEC-335-Ethical Hacking]]
