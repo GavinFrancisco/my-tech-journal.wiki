@@ -10,6 +10,8 @@
 
 * [[SEC-350-Enterprise and Network Security Controls]]
 * [[SEC-335-Ethical Hacking]]
+* [[SEC-260-Web and Applications Security]]
+* [[SEC-250-Computer & Network Security]]
 * [SEC-110-Cybersecurity Fundamentals](https://github.com/GavinFrancisco/my-tech-journal/wiki/SEC-110)
 
 ## System Administration
