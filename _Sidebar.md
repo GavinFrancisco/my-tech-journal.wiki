@@ -1,5 +1,3 @@
-# Gavin's Tech Journals
-
 ## Networking
 
 * [[NET-330-Network Design]]
