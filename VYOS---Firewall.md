@@ -63,6 +63,15 @@ Ensure will all commands you start by using `configure` and then end it with `co
 
 ## Forwarding DNS
 
+`set service dns forwarding listen-address (IP address)`
+- IP address should be one of your internal connecitons like DMZ
+
+`set service dns forwarding allow-from (IP address)`
+- IP address should be the Network IP, like 172.16.50.0/29
+
+`set service dns forwarding system`
+- Sets the command
+
 ![image](https://github.com/user-attachments/assets/1d25b002-01eb-4a3a-8c15-48c1e43eb9ff)
 
 
