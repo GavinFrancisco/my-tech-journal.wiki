@@ -61,7 +61,30 @@ Once again, we have another Centos07 machine meaning to use [[nmtui]] and since 
 
 ## Step 2: Creating a web-server
 
+Now that our four systems are up and running, lets start adding programs to them! Our web01 will need to start a web-server so lets first ensure that its up and running. 
+
+![image](https://github.com/user-attachments/assets/796de813-0868-4135-8179-d693b62087db)
+
+Lets also ensure that we can post it ourwards as right now our personal firewall is blocking it.
+
+![image](https://github.com/user-attachments/assets/ee43dc4c-5f6c-4295-9906-2a7173af6d03)
+
+Like always, make sure you refresh and save :)
+
+![image](https://github.com/user-attachments/assets/2d3dfbc7-3578-49ed-bc38-0463049fbe9b)
+
+Now logging into rw01 well need to do just one more step in order to ensure we can access it. Since rw01 is outside the network, we need to set a hop in order to anything on its IP range. 
+
+![image](https://github.com/user-attachments/assets/8c168f6e-c598-40a3-b8a6-e942817d12c0)
+
+Now we go to the website well see its there!... or at least the test page is!
+
+![image](https://github.com/user-attachments/assets/cc3353b4-683f-4f96-afb7-f5abdfee58f7)
+
 ## Step 3: Creating a working log-server
+
+Now that our web01 is posting out its web-server, lets set up a log-server on log01 in order read errors and messages on our other systems. Once again, well have to test rsyslog to see if its installed and running
+
 
 ## Step 4: ssh
 
