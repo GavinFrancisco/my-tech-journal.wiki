@@ -85,6 +85,31 @@ Now we go to the website well see its there!... or at least the test page is!
 
 Now that our web01 is posting out its web-server, lets set up a log-server on log01 in order read errors and messages on our other systems. Once again, well have to test rsyslog to see if its installed and running
 
+![image](https://github.com/user-attachments/assets/8e7e82aa-5338-426d-880f-5417f9c1bcb6)
+
+Well now need to go into /etc/rsyslon.conf file and change two setting to ensure that its listening on the proper ports. Simply just remove the # on these four lines
+
+![image](https://github.com/user-attachments/assets/f68c050e-fcad-42ef-8038-53b04da1a863)
+
+You can check to make sure its working successfully by running `netstat -tupan | grep 514` and you should see something similar below. 
+
+![image](https://github.com/user-attachments/assets/51bf99d4-e4fa-43e0-b154-5a69b96f3530)
+
+We now need to test our log server by setting up the same thing on web01, enuring its running and then creating a folder called `/etc/rsyslog.d/sec350.conf` as they will tell it where to send the log messages. 
+
+- user.notice = messages
+- @172.16.50.5 = receives messages
+
+![image](https://github.com/user-attachments/assets/a9393a02-fb54-40f0-8481-3e1cbabe089e)
+
+Lets now do a test run to ensure everything is running smoothly. Lets restart both our servers to save our changes. Now run the command below to send a message to log01
+
+![image](https://github.com/user-attachments/assets/6b3ae07d-96bc-4090-b483-e77ac651829e)
+
+Lets now check log01 and you should see our test message!
+
+![image](https://github.com/user-attachments/assets/fb0213c8-8e03-4060-bfa5-6c2cf9e9bcad)
+
 
 ## Step 4: ssh
 
