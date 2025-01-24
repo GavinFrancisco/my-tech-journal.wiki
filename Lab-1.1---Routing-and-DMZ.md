@@ -120,3 +120,5 @@ Our final step of lab 1.1 is to ensure all systems can ssh into one another. Thi
 
 ***
 # Trouble shooting and Problem solving
+
+There was some problems around my firewall as mentioned earlier but other than that the lab went smooth. Most of it was trying to remember commands and ensuring everything was set properly. 
