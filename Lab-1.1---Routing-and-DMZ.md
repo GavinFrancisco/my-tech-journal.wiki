@@ -38,9 +38,26 @@ At this point you should be able to access the internet, however for me I could 
 ![image](https://github.com/user-attachments/assets/bd444272-db9a-4e15-a18d-1f046d75e8e4)
 
 
-### Setting up wb01
+### Setting up web01
+
+Web01 is very similar to rw01 as both linux boxes, this one just being centos07. We'll set it up the same using [[nmuti]] but well have to add a few rules in our fw01 to ensure it can ping outwards. Because web01 is inside the network, it needs to get permissions from the firewall to ping outwards. 
+
+![image](https://github.com/user-attachments/assets/c8c1805a-2c9c-49d9-b4fd-d95f63ca3ca5)
+
+This should allow you to ping 8.8.8.8 but not google.com
+
+![image](https://github.com/user-attachments/assets/8fa27660-5f6b-4970-85d7-e9287cbe59ea)
+
+The command below will allow you to ping both
+
+![image](https://github.com/user-attachments/assets/ea533c9d-7063-4100-9a3c-b652882026a0)
 
 ### Setting up log01
+
+Once again, we have another Centos07 machine meaning to use [[nmtui]] and since we already have the rules set, it should be able to ping google.com no problem.
+
+![image](https://github.com/user-attachments/assets/8ab8e96b-adbc-44a9-8601-eea7a9aabda7)
+
 
 ## Step 2: Creating a web-server
 
