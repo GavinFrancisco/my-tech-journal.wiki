@@ -40,7 +40,7 @@ At this point you should be able to access the internet, however for me I could 
 
 ### Setting up web01
 
-Web01 is very similar to rw01 as both linux boxes, this one just being centos07. We'll set it up the same using [[nmuti]] but well have to add a few rules in our fw01 to ensure it can ping outwards. Because web01 is inside the network, it needs to get permissions from the firewall to ping outwards. 
+Web01 is very similar to rw01 as both linux boxes, this one just being centos07. We'll set it up the same using [[nmtui]] but well have to add a few rules in our fw01 to ensure it can ping outwards. Because web01 is inside the network, it needs to get permissions from the firewall to ping outwards. 
 
 ![image](https://github.com/user-attachments/assets/c8c1805a-2c9c-49d9-b4fd-d95f63ca3ca5)
 
