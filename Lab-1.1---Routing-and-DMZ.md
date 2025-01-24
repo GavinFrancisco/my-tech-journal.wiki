@@ -15,8 +15,28 @@ Rw01 is our basic ubuntu box and has some pretty basic set up thanks to [[nmtui]
 
 We can also check our internet connection to ensure that everything is working properly. 
 
+![image](https://github.com/user-attachments/assets/fe172382-2b5f-48ae-811d-34efbf656330)
 
 ### Setting up fw01
+
+Fw01 is not as simple as this is command line [[VYOS - Firewall]] meaning I'll have to learn and execute all the command via command line. I won't be going into as much detail here as the [[VYOS - Firewall]] section has more indept commands, below is just going to be short blerbs on what they are and do.
+
+- Setting hostname
+
+![image](https://github.com/user-attachments/assets/1120c35f-e03e-486d-9147-939914e243ce)
+
+- Ensuring proper connections with your eths
+
+![image](https://github.com/user-attachments/assets/8b0eb2dd-159f-442b-95a3-7d8f22f74db2)
+
+- Configuring hops
+
+![image](https://github.com/user-attachments/assets/422ee09c-e0e7-465e-8b9b-7d9937f597f4)
+
+At this point you should be able to access the internet, however for me I could not and needed to add an outbound rule. Once again this will be explained better in the [[VYOS - Firewall]] page but below are simple screenshots.
+
+![image](https://github.com/user-attachments/assets/bd444272-db9a-4e15-a18d-1f046d75e8e4)
+
 
 ### Setting up wb01
 
