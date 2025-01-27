@@ -61,4 +61,4 @@ West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
 `(config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)`
 
 ***
-Trouble Shooting and Problems 
+# Trouble Shooting and Problems 
