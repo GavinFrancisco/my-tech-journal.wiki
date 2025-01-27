@@ -1,13 +1,12 @@
 # Description
 
 ***
-# Labs
-
-* [[Lab 2-1 Subnet Design]]
+# Activities
 
 ***
 # Assignments
 
 ***
-# Activities
+# Labs
 
+* [[Lab 2-1 Subnet Design]]
