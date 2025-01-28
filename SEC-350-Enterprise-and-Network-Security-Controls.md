@@ -22,6 +22,7 @@
 # Labs
 
 - [[Lab 1.1 - Routing and DMZ]]
+- [[Lab 2.1 - Standardizing on Timezone]]
 
 ***
 # Third Party Tools
