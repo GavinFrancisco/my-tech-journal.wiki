@@ -32,6 +32,10 @@ On to the next machine! logging into web01 were going to do a very similar comma
 
 ![image](https://github.com/user-attachments/assets/9406961b-e1ba-4dc6-a3e5-2c1da271afb4)
 
+Lastly is log01 and its a mix of the commands above, do ignore that I named it web01 in one of the messages as this was an error on my part.
+
+![image](https://github.com/user-attachments/assets/1608a40e-135d-4e8c-bc06-ecaddf9fd541)
+
 
 ***
 # Trouble Shooting and Problem Solving 
