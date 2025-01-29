@@ -26,6 +26,12 @@ Now with that in place, lets run another `logger` test command and see the diffe
 
 ![image](https://github.com/user-attachments/assets/e04f6752-d0ea-4683-96ef-9b75801d49d6)
 
+## [[web01]] && [[log01]]
+
+On to the next machine! logging into web01 were going to do a very similar command but the /etc/rsyslog.conf page is a little different looking so instead we'll comment out the module section. Other than that the commands are below in the screenshots
+
+![image](https://github.com/user-attachments/assets/9406961b-e1ba-4dc6-a3e5-2c1da271afb4)
+
 
 ***
 # Trouble Shooting and Problem Solving 
