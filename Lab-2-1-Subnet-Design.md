@@ -4,6 +4,9 @@ In this lab, I focused on creating a subnet with different VLANs
 ***
 # Working Notes
 
+![{E6F3AA14-B591-4CDC-A08B-034AC4E43BF4}](https://github.com/user-attachments/assets/247fedf8-e54e-4610-a4dc-5c0901ab4226)
+
+
 Lab 2-1: Subnet Design
 
 Network: 10.8.0.0/16
