@@ -16,6 +16,10 @@ Ensure will all commands you start by using `configure` and then end it with `co
 ![image](https://github.com/user-attachments/assets/e78299f1-50e6-48c5-b4df-fb8118be94b3)
 
 
+## How to change password on user
+
+`set system login user [username] authentication plaintext-password [new password]`
+
 ## Configuring interfaces
 
 `set interfaces ethernet (connection port) description (description)`
