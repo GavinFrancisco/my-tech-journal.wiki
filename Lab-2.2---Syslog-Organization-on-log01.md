@@ -1,9 +1,9 @@
-Lab Description
+# Lab Description
 
 
 ***
-Working Notes
+# Working Notes
 
 
 ***
-Trouble Shooting and Problem Solving
+# Trouble Shooting and Problem Solving
