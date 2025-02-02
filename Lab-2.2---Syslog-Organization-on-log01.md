@@ -45,7 +45,8 @@ Now lets create some logs by failing our sign a few times.
 
 As we can see, the failed logs are now here. 
 
-![image](https://github.com/user-attachments/assets/746e9408-3e0f-41b7-bbb1-606cb65843c4)
+![image](https://github.com/user-attachments/assets/bb9bf370-c115-47cf-9cbc-715c75e3dd31)
+
 
 
 ***
