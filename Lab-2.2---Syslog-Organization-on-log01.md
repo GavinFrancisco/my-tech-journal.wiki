@@ -47,6 +47,33 @@ As we can see, the failed logs are now here.
 
 ![image](https://github.com/user-attachments/assets/bb9bf370-c115-47cf-9cbc-715c75e3dd31)
 
+Now lets focus on fw01 as this will follow similar steps, but different commands. First remote in and run the commands below as this will allow ssh logs to each our log server, showing up the failed ssh logs we want to see. 
+
+![image](https://github.com/user-attachments/assets/e04b9820-9e16-40b8-ba49-65e20efd88c1)
+
+This part of the lab also required us to set a tree, which is a problem as we don't have any installed. Not to fear! the solution is listed below. 
+
+First we need back-up our server and everything on it, as to install the tree well have to cut a lot of space meaning we could lost valuable data. Well also create a new file called CentOS.Base.Repo as this will be where our tree is built from.
+
+![image](https://github.com/user-attachments/assets/96e535ce-f8f0-42b5-9fd4-ba62d71a4ea8)
+
+Below is the code inside the file.
+
+![image](https://github.com/user-attachments/assets/5d90c081-b688-4592-aec9-032705ac193a)
+
+With that saved and ready, run `sudo yum clean all` then `sudo yum makecache` as this will get us the space needed in order to install our tree. Now run `sudo yum install -y tree` and if done right your tree should not be installing!
+
+With this done, lets now run an ssh command as a nonexistent user in order to populate our logs. 
+
+![image](https://github.com/user-attachments/assets/1cf813fc-c9dd-4d2d-9cc5-9506963e7616)
+
+Now if we run a `tree .` command you should see your tree working!
+
+![image](https://github.com/user-attachments/assets/745aabfd-9e01-436f-9139-1587f148e75f)
+
+And if we look at our log, you'll see its showing a failed attempt. 
+
+![image](https://github.com/user-attachments/assets/92c22148-695d-4a09-be02-64b83f0dfff0)
 
 
 ***
