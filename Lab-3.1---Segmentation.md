@@ -29,6 +29,17 @@ Lets also set up out MGMT02 while were at it, and if all worked well we should s
 
 ![image](https://github.com/user-attachments/assets/0e4a49db-e142-42bf-9926-401ebb8abc84)
 
+Now that our MGTM section of the network has internet and can talk throughout the network, lets set up our final machine JUMP. JUMP is going to replace our Log01 box by using Wazuh. 
+
+![image](https://github.com/user-attachments/assets/8fa7933c-37d5-400e-9cf3-584df2229858)
+
+Now that all our boxes are up and running. Lets stop sending packets over to log since its no longer running. Do this on web01 and fw01
+
+![image](https://github.com/user-attachments/assets/ff8eca38-3fc0-4120-9996-413010280bfd)
+
+The last step of this lab is a few ping packets but that shouldn't be too bad as our system is correctly communicating. 
 
 ***
 # Trouble Shooting and Problem Solving
+
+Make sure your boxes are up and running along with all services before you test them :)
