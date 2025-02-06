@@ -1,5 +1,6 @@
 # Lab Description
 
+In this lab, we focused on creating and setting up a DHCP server to statically give out IPs to a network
 
 ***
 # Working Notes
