@@ -16,10 +16,9 @@
 | wks01 | 172.16.150.50|
 
 ***
-# Activities
+# Midterm set up
 
-***
-# Assignments
+- [[vyos firewalls]]
 
 ***
 # Labs
