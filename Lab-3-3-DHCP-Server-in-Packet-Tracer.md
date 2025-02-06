@@ -7,11 +7,11 @@ In this lab, we focused on creating and setting up a DHCP server to statically g
 
 ![{B21F629D-4A96-4640-910E-8746DDC51213}](https://github.com/user-attachments/assets/6b83ffcd-aa84-4a07-81ff-a261a7ed3c6e)
 
-To start, well create a DHCP server give it the IP address 10.8.10.2
+To start, well create a DHCP server give it the IP address 10.8.10.2. Next well set up the DHCP configurations below, well want to name these the same as the VLANS in order to ensure that the right packets go to the right computers. Below is a screenshot of the configurations.
 
 ![{7F933AB5-4AD0-4813-A863-2982CCCA576E}](https://github.com/user-attachments/assets/3cb153e5-e8a1-4585-b6cc-4c5ff0b6e02f)
 
-![{BAFA78D6-8D98-4A7D-897D-43D911BA7FB6}](https://github.com/user-attachments/assets/0a318be2-2f95-4346-854b-b8a73061c10e)
+Now we need to set up the allow the DHCP packets to go through the East Core Switch, well do this by going into command line. Then select the VLAN network and allow DHCP help as shown below in the screenshot. 
 
 ![{8634C272-756D-4F8B-8BFD-B7CCDB418AFB}](https://github.com/user-attachments/assets/5a366b87-9d40-4ca2-8828-1cc10fc80ddf)
 
