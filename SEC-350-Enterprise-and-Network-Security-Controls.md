@@ -32,3 +32,4 @@
 # Third Party Tools
 
 - [[VYOS - Firewall]]
+- [[wazuh]]
