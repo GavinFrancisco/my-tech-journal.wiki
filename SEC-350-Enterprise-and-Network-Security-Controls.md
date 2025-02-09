@@ -32,4 +32,4 @@
 # Third Party Tools
 
 - [[VYOS - Firewall]]
-- [[wazuh]]
+- [[wazuh - Log server]]
