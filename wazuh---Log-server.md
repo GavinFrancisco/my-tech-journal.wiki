@@ -7,9 +7,15 @@ Wazuh is a free and open source security platform that unifies XDR and SIEM prot
 
 ## Installing Wazuh
 
+First pull the installer using git, I am using 4.3 but change that to any edition you so please. Then run the installer, you can do this in one line as seen below.
+
 ![image](https://github.com/user-attachments/assets/ffa1d46c-27a6-4685-97bc-4b13cc46aa62)
 
+It will take a while to install and get running but in the end you will see a screen similar to below. 
+
 ![image](https://github.com/user-attachments/assets/8b5e4719-8354-496d-b15c-e7139478b1c1)
+
+Then go to the website using the IP address on the machine installed. Using the username and password displayed at the end of your install, login and you should be in!
 
 ![image](https://github.com/user-attachments/assets/b6d39be3-8012-437e-9dde-09594cc23f64)
 
@@ -35,11 +41,15 @@ Then if the install has worked correctly, refresh the wazuh page and you should 
 
 ## How to change a user password
 
+First download the password changer, do note that you don't need to reinstall it if its already installed.
 
+![image](https://github.com/user-attachments/assets/3066122f-100f-4889-9b8a-15e32a074a5a)
+
+Next run the command below, changing the `-u` to the username and `-p` to the password you want to set on the machine.
 
 ![image](https://github.com/user-attachments/assets/dde89add-a358-4496-9ea2-abd919910eca)
 
-![image](https://github.com/user-attachments/assets/3066122f-100f-4889-9b8a-15e32a074a5a)
+Then reload the system and it will be set!
 
 ![image](https://github.com/user-attachments/assets/7888a460-d25c-4598-b771-a826cc853137)
 
