@@ -1,9 +1,3 @@
-## Networking
-
-* [[NET-330-Network Design]]
-* [[NET-215-Network Protocols]] - WIP
-* [NET-150-02-Network Fundamentals](https://github.com/GavinFrancisco/my-tech-journal/wiki/NET-150-02) - WIP
-
 ## Security
 
 * [[SEC-350-Enterprise and Network Security Controls]]
@@ -19,6 +13,11 @@
 * [SYS-255-Sysadmin & Net Services I](https://github.com/GavinFrancisco/my-tech-journal/wiki/SYS-255-02)
 * [[SYS-140-Systems Fundamentals]] - WIP
 
+## Networking
+
+* [[NET-330-Network Design]]
+* [[NET-215-Network Protocols]] - WIP
+* [NET-150-02-Network Fundamentals](https://github.com/GavinFrancisco/my-tech-journal/wiki/NET-150-02) - WIP
 
 ## Other useful commands
 * [[CentOS 7]]
