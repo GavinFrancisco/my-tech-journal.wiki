@@ -1,3 +1,9 @@
+# Lab description
+
+
+
+# Working Notes
+
 ![{DEF0AAD8-A571-424F-920E-DC6DE29751DE}](https://github.com/user-attachments/assets/11952a7d-e510-4802-806e-6614cbcd20a8)
 
 Comamnds
@@ -25,3 +31,7 @@ North Pinging South
 DNS host name resolved
 
 ![{BDD07B3F-5BB3-4DF1-971A-233D5F4EA125}](https://github.com/user-attachments/assets/3d74ab10-12e4-4cee-87a6-36ff81e087cf)
+
+# Trouble shooting and Problem solving
+
+It didn't work for me when I first started, came back a day later and it all magically worked... Gotta love technology. 
