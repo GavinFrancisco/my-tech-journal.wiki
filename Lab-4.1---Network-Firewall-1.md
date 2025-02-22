@@ -41,6 +41,34 @@ If you done it correctly you should see a failed ping packet from rw01 to web01
 
 ![image](https://github.com/user-attachments/assets/030e6b2c-5a15-4c25-8488-bd2020a71fc7)
 
+Now lets set up the firewall so that way we can access our web01 page and use a wget to get it.
+
+![image](https://github.com/user-attachments/assets/cde8ccf5-d355-4ad2-be1b-313d6b979128)
+
+Although the screenshot above is correct, we need to allow traffic back through the firewall!
+
+![image](https://github.com/user-attachments/assets/bee3e229-cacc-4c96-8abe-9ebfd29548ed)
+
+Now you should be able to access the website
+
+![image](https://github.com/user-attachments/assets/5fa9a65a-0430-4fc0-ae0b-e2e002ded284)
+
+![image](https://github.com/user-attachments/assets/d03504ee-d83e-41d3-a810-abf14e4ae4f6)
+
+### LAN-to-DMZ
+
+The first part of setting up LAN-to-DMZ/DMZ-to-LAN is mainly focused on wazuh logs. Wazuh uses port 1514,1515 in order to send and receive traffic. We can cat out our log file in the firewall in order to see the traffic (which is really helpful for trouble shooting!)
+
+![image](https://github.com/user-attachments/assets/52cf757f-4bc6-4a93-bcd7-fdf0ece43161)
+
+![image](https://github.com/user-attachments/assets/ba635e69-21dd-48bc-b386-a98e66c08bb7)
+
+Lets also set up the traffic so it can come back through the firewall too. A simple command but very important!
+
+![image](https://github.com/user-attachments/assets/5c61e49d-0faa-4066-947d-32eceba4ca03)
+
+### DMZ-to-LAN
+
 
 
 ## Part 2: FW-MGMT
@@ -57,4 +85,6 @@ So a problem I encountered pretty early on was this one (see image below) where 
 So what was the problem? The firewall names are messed up! As seen below both the firewalls were named the same thing leading to no traffic being able to move through them. A simple fix, but one that took hours for me to notice!
 
 ![image](https://github.com/user-attachments/assets/b80fbd53-e9c4-4b31-b9d8-677edeabe6f8)
+
+- Thank you Connor :)
 
