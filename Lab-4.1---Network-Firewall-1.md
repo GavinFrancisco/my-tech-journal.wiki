@@ -5,6 +5,8 @@ In this lab we better configured our firewalls by shutting down the traffic betw
 ***
 # Working Notes
 
+(Some screenshots will be ssh and others will be from the box. My machine was bugged for a while and I ended up fixing it with a simple reboot)
+
 ## Pre-lab check up
 
 Its very vital to this lab to ensure all your systems can communicate with one another. If they can't it becomes much harder to trouble shoot along with even getting them working. Below is a few screenshots of what should be working and communicating. 
@@ -19,7 +21,27 @@ Its very vital to this lab to ensure all your systems can communicate with one a
 
 ## Part 1: FW01
 
-Starting off on this lab
+Starting off on this lab you may run into an error like the one below. This is because we didn't set up our zone-policies! Lets do that real quick and then we can start our lab.
+
+![image](https://github.com/user-attachments/assets/6007571a-96b8-4eb3-8c97-1af6ee3b9895)
+
+![image](https://github.com/user-attachments/assets/e8bd31be-2933-497e-af57-4f7bd728badd)
+
+Now we can actually set some firewall rules, lets set a few for our WAN-to-DMZ 
+
+### WAN-to-DMZ
+
+![image](https://github.com/user-attachments/assets/7c117606-5a75-453d-965d-138bcb5e2ae3)
+
+We also need those zone-policies!
+
+![image](https://github.com/user-attachments/assets/3ac81afe-8c88-46fc-8fbc-64e253f3a01b)
+
+If you done it correctly you should see a failed ping packet from rw01 to web01
+
+![image](https://github.com/user-attachments/assets/030e6b2c-5a15-4c25-8488-bd2020a71fc7)
+
+
 
 ## Part 2: FW-MGMT
 
