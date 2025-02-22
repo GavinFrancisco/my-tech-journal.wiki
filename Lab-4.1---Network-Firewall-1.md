@@ -67,7 +67,41 @@ Lets also set up the traffic so it can come back through the firewall too. A sim
 
 ![image](https://github.com/user-attachments/assets/5c61e49d-0faa-4066-947d-32eceba4ca03)
 
-### DMZ-to-LAN
+Now lets configure DMZ-to-LAN 
+
+![image](https://github.com/user-attachments/assets/7e181c4d-72a0-4182-b617-fabca6c3a683)
+
+![image](https://github.com/user-attachments/assets/016b627d-da75-488c-9205-01c9f46a4227)
+
+## WAN-to-LAN
+
+As usual, allow traffic in and then well allow all outside traffic in order to access the internet without issue.
+
+![image](https://github.com/user-attachments/assets/b8f31e5c-ade4-4ad9-8020-e86cdfa9b1df)
+
+![image](https://github.com/user-attachments/assets/320cd80c-6f69-42bf-a0be-345e5d6e4d22)
+
+As seen below, we got access.
+
+![image](https://github.com/user-attachments/assets/3856cf16-2b95-4026-a6cc-ae26f38200fb)
+
+Lets also allow wks01 to access web01
+
+![image](https://github.com/user-attachments/assets/4b2182e0-47bb-4ca1-bcc0-02b5439ad9fc)
+
+![image](https://github.com/user-attachments/assets/c60a041d-49c5-426e-8c04-9d5c4073a26a)
+
+![image](https://github.com/user-attachments/assets/0f59f10b-b3ed-4b52-8096-9b6d24dde8f4)
+
+Lastly lets allow ssh into DMZ, this will also allow us to test Wazuh to make sure its still receiving logs 
+
+![image](https://github.com/user-attachments/assets/3dcad1df-ecba-4a84-8ba6-444e1d230685)
+
+And now if we test it, we should see logs!
+
+![image](https://github.com/user-attachments/assets/0a4e1ff7-89bb-4b6b-8c67-baa9a99a627e)
+
+
 
 
 
