@@ -27,6 +27,7 @@
 - [[Lab 2.1 - Standardizing on Timezone]]
 - [[Lab 2.2 - Syslog Organization on log01]]
 - [[Lab 3.1 - Segmentation]]
+- [[Lab 4.1 - Network Firewall 1]]
 
 ***
 # Third Party Tools
