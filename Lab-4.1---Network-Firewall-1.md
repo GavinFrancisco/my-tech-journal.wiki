@@ -101,12 +101,23 @@ And now if we test it, we should see logs!
 
 ![image](https://github.com/user-attachments/assets/0a4e1ff7-89bb-4b6b-8c67-baa9a99a627e)
 
-
-
-
-
 ## Part 2: FW-MGMT
 
+We're basically going to reuse all of our commands from the previous section and reuse them here on FW-MGMT
+
+(Brief summary) Set the zone-policies, rule 20 is for allowing Wazuh logs to travel using port 1514,1515. Rule 10 is allowing wazuh to access web01 via the internet and rule 15 is allowing ssh. Lastly we allow all traffic to come back.
+
+![image](https://github.com/user-attachments/assets/1a52143d-b373-464d-8352-eaed0aae952d)
+
+![image](https://github.com/user-attachments/assets/c080e7ab-eafd-430a-9a02-10e885e1edd0)
+
+Now lets run a few tests. First well wget the website, ping it, and then see if we can still see wazuh logs. 
+
+![image](https://github.com/user-attachments/assets/00a7923e-a8de-4831-893e-8d75a8f9867d)
+
+![image](https://github.com/user-attachments/assets/5c77d9e0-bd31-44a4-9aba-0f78c799904c)
+
+![image](https://github.com/user-attachments/assets/99a786fb-299f-4283-9887-97f18466dc9d)
 
 
 ***
