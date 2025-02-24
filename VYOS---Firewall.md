@@ -78,6 +78,11 @@ Ensure will all commands you start by using `configure` and then end it with `co
 
 ![image](https://github.com/user-attachments/assets/1d25b002-01eb-4a3a-8c15-48c1e43eb9ff)
 
+## deleting commmands
+
+`delete` then the name of the command
+
+ex: delete firewall name DMZ-to-LAN rule 10
 
 ***
 # Trouble shooting / Tricks
