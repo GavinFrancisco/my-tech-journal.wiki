@@ -11,3 +11,4 @@
 - [[Lab 3-3 DHCP Server in Packet Tracer ]]
 - [[Lab 4-1 DNS Security]]
 - [[Lan 5-1 Small Enterprise-Class]]
+- [[Lab 6-1 NAT Configuration]]
