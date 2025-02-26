@@ -12,3 +12,4 @@
 - [[Lab 4-1 DNS Security]]
 - [[Lab 5-1 Small Enterprise-Class]]
 - [[Lab 6-1 NAT Configuration]]
+- [[Lab 6-2 PAT Configuration]]
