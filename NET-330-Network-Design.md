@@ -13,3 +13,4 @@
 - [[Lab 5-1 Small Enterprise-Class]]
 - [[Lab 6-1 NAT Configuration]]
 - [[Lab 6-2 PAT Configuration]]
+- [[Lab 6-3 NAT LAB 3- Champlain Example Lab]]
