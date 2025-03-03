@@ -28,6 +28,7 @@
 - [[Lab 2.2 - Syslog Organization on log01]]
 - [[Lab 3.1 - Segmentation]]
 - [[Lab 4.1 - Network Firewall 1]]
+- [[Lab 5.1 - Wazuh WAF]]
 
 ***
 # Third Party Tools
