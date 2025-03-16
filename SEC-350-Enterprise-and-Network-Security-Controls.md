@@ -29,6 +29,7 @@
 - [[Lab 3.1 - Segmentation]]
 - [[Lab 4.1 - Network Firewall 1]]
 - [[Lab 5.1 - Wazuh WAF]]
+- [[Lab 6.1 - Port forwarding]]
 
 ***
 # Third Party Tools
