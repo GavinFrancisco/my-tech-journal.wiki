@@ -14,10 +14,14 @@
 
 # Deliverables 
 
-## Deliverable 1: Backup your current fw01 configuration github, provide a screenshot of the raw commands necessary to reconstitute your firewall.  Remember, there may be some adjustments in IP addresses and rules for your internal systems.
+## Deliverable 1: 
+- Backup your current fw01 configuration github, provide a screenshot of the raw commands necessary to reconstitute your firewall.  Remember, there may be some adjustments in IP addresses and rules for your internal systems.
 
-Deliverable 2: Provide a screenshot of your new web server on jump or practice, you can navigate to it from mgmt01
+## Deliverable 2: 
+- Provide a screenshot of your new web server on jump or practice, you can navigate to it from mgmt01
 
-Deliverable 3: Practice this on either mgmt02 or wks01.  Figure out how to create a keypair using either powershell or PuTTY, transfer the public portion to one of your linux systems and demonstrate a passwordless login from windows to a linux system.
+## Deliverable 3: 
+- Practice this on either mgmt02 or wks01.  Figure out how to create a keypair using either powershell or PuTTY, transfer the public portion to one of your linux systems and demonstrate a passwordless login from windows to a linux system.
 
-There is no deliverable associated with this, but it is recommended that you practice this too.  If using jump, take a snapshot of jump before you do this so you can revert it back to the correct network and configuration.
+## Deliverable 4:
+- If using jump, take a snapshot of jump before you do this so you can revert it back to the correct network and configuration.
