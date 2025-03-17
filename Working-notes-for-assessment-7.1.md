@@ -28,7 +28,7 @@
 
 ## Deleting an agent off wazuh
 
-- 
+- https://documentation.wazuh.com/current/user-manual/agent/agent-management/remove-agents/remove.html
 
 ## Setting up a passwordless login from windows10 to Linux
 
