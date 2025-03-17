@@ -20,6 +20,8 @@
 
 ## How to create, set up, and use DHCP
 
+- https://documentation.ubuntu.com/server/how-to/networking/install-isc-dhcp-server/index.html
+
 ## Nginx webserver
 
 - https://ubuntu.com/tutorials/install-and-configure-nginx#2-installing-nginx 
