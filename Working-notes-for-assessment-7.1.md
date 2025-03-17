@@ -5,12 +5,16 @@
 # New boxes
 
 ## Traveler
+- Replaces rw01, Windows 10 box
 
 ## edge01
+- Replaces fw01
 
 ## nginx01
+- Replaces web01, Ubuntu need to learn how to set up nginx
 
 ## dhcp01
+- New box, used to give an address to wks01
 
 # Research tasks
 
