@@ -2,6 +2,16 @@
 
 ![{35388847-7D33-42CE-9CAA-8C8DEBAA6B2C}](https://github.com/user-attachments/assets/73e4762a-bb62-462f-9947-3e5684bc319e)
 
+# New boxes
+
+## Traveler
+
+## edge01
+
+## nginx01
+
+## dhcp01
+
 # Research tasks
 
 ## How to create, set up, and use DHCP
