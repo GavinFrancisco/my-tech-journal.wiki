@@ -28,7 +28,11 @@
 
 ## Deleting an agent off wazuh
 
+- 
+
 ## Setting up a passwordless login from windows10 to Linux
+
+- Should be similiar to setting up a ssh keypair
 
 # Requirements 
 
