@@ -22,6 +22,8 @@
 
 ## Nginx webserver
 
+- https://ubuntu.com/tutorials/install-and-configure-nginx#2-installing-nginx 
+
 ## Deleting an agent off wazuh
 
 ## Setting up a passwordless login from windows10 to Linux
