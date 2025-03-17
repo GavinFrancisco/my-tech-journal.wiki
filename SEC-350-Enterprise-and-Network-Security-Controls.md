@@ -19,6 +19,7 @@
 # Midterm set up
 
 - [[vyos firewalls]]
+- [[Working notes for assessment 7.1]]
 
 ***
 # Labs
