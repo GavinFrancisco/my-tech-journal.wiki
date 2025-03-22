@@ -18,6 +18,7 @@
 ***
 # Midterm set up
 
+- [[Default passwords]]
 - [[vyos firewalls]]
 - [[Working notes for assessment 7.1]]
 
