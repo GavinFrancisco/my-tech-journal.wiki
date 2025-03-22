@@ -2,6 +2,38 @@
 
 # Fw01
 
+configure commands edge01
+Network adapter 1: WAN
+Network adapter 2: DMZ
+Network adapter 3: LAN
+set system host-name edge01-gavin
+set system name-server 10.0.17.2
+set interfaces ethernet eth0 address 10.0.17.116/24
+set interfaces ethernet eth0 description Gavin-WAN
+set interfaces ethernet eht1 address 172.16.50.2/29
+set interfaces ethernet eth1 description Gavin-DMZ
+set interfaces ethernet eth2 address 172.16.150.2/24
+set interfaces ethernet eth2 description Gavin-LAN
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name-server 10.0.17.2
+
+Internet access to zones
+DMZ
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+commit/save
+set service dns forwarding listen-address 172.16.50.2
+set service dns forwarding allow-from 172.16.50.0/29
+
+LAN
+set nat source rule 20 outbound-interface eth0
+set nat source rule 20 source address 172.16.150.0/24
+set nat source rule 20 translation address masquerade
+commit/save
+set service dns forwarding listen-address 172.16.150.2
+set service dns forwarding allow-from 172.16.150.0/24
+
 ![image](https://github.com/user-attachments/assets/3363c8c5-8084-4936-ab49-1bb097e31bd0)
 
 ![image](https://github.com/user-attachments/assets/c68a4c4e-4898-4db3-87bd-95ac6a0584e1)
