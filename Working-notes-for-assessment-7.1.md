@@ -7,6 +7,9 @@
 ## Traveler
 - Replaces rw01, Windows 10 box
 
+![{41BCFABC-1D92-4557-B0AB-503637FBDC62}](https://github.com/user-attachments/assets/ac22ad58-c937-413a-b9a8-b412a2cb3225)
+
+
 ## edge01
 - Replaces fw01
 
