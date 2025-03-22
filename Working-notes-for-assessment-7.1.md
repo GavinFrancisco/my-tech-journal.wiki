@@ -13,6 +13,9 @@
 ## edge01
 - Replaces fw01
 
+![{60F1E1A7-3587-4655-BC29-048ECC00DB69}](https://github.com/user-attachments/assets/ab6f9a68-c026-47d6-956b-53da83c9e1e8)
+
+
 ## nginx01
 - Replaces web01, Ubuntu need to learn how to set up nginx
 
