@@ -53,6 +53,15 @@ Then reload the system and it will be set!
 
 ![image](https://github.com/user-attachments/assets/7888a460-d25c-4598-b771-a826cc853137)
 
+## Stuck loading
+
+Sometimes wazuh doesn't always wanna work and when accessing it via the webpage it doesn't always load, try the commands below as usually one of them isn't started.
+
+```
+sudo systemctl start wazuh-manager
+sudo systemctl start wazuh-dashboard
+sudo systemctl start wazuh-indexer
+```
 
 ***
 # Trouble shooting / Tricks
