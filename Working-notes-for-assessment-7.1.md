@@ -63,8 +63,9 @@ subnet 172.16.150.0 netmask 255.255.255.0{
 }
 ```
 
-sudo systemctl restart isc-dhcp-server.service
-sudo systemctl status isc-dhcp-server.service
+`sudo systemctl restart isc-dhcp-server.service`
+
+`sudo systemctl status isc-dhcp-server.service`
 
 ## Setting up a passwordless login from windows10 to Linux
 
