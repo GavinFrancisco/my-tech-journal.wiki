@@ -38,14 +38,15 @@
 
 - All systems should have an accurate hostname.
 
-![{BF8EE56C-B775-4C1A-A409-699BCD63F627}](https://github.com/user-attachments/assets/2c6ad613-8873-498c-8a5c-4702d7352073)
-![{1B185F41-DF26-4A72-9E93-9A170BC49B15}](https://github.com/user-attachments/assets/b5e3ca80-5f10-4bd5-b123-f55b32a50eaf)
-
 
 
 - All Linux systems should have a named sudo or administrator user.
 - The two new ubuntu systems do not have a host firewall enabled, this is ok (for now)
 - wks1, mgmt01 should be able to surf the internet.
+
+![{BF8EE56C-B775-4C1A-A409-699BCD63F627}](https://github.com/user-attachments/assets/2c6ad613-8873-498c-8a5c-4702d7352073)
+![{1B185F41-DF26-4A72-9E93-9A170BC49B15}](https://github.com/user-attachments/assets/b5e3ca80-5f10-4bd5-b123-f55b32a50eaf)
+
 - wks1, mgmt01 should be able to navigate to nginx01
 - mgmt01 should be able to ssh to nginx01
 - nginx01 and dhcp01 should have wazuh agents installed and be able to connect to wazuh
