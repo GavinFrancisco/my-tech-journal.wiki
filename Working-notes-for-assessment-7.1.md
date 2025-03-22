@@ -2,32 +2,6 @@
 
 ![{35388847-7D33-42CE-9CAA-8C8DEBAA6B2C}](https://github.com/user-attachments/assets/73e4762a-bb62-462f-9947-3e5684bc319e)
 
-# New boxes
-
-## Traveler
-- Replaces rw01, Windows 10 box
-
-![{41BCFABC-1D92-4557-B0AB-503637FBDC62}](https://github.com/user-attachments/assets/ac22ad58-c937-413a-b9a8-b412a2cb3225)
-
-
-## edge01
-- Replaces fw01
-
-![{60F1E1A7-3587-4655-BC29-048ECC00DB69}](https://github.com/user-attachments/assets/ab6f9a68-c026-47d6-956b-53da83c9e1e8)
-
-
-## nginx01
-- Replaces web01, Ubuntu need to learn how to set up nginx
-
-![{60C9C382-F2AA-415C-9194-6F48A1312F07}](https://github.com/user-attachments/assets/39080f74-0f10-4a5f-9b44-5002fa3899b2)
-
-
-## dhcp01
-- New box, used to give an address to wks01
-
-![{87D5E6C8-493A-46A9-896A-4BF780094235}](https://github.com/user-attachments/assets/0082f6bd-c4b6-4857-9fcc-1cedd8ad0892)
-
-
 # Research tasks
 
 ## How to create, set up, and use DHCP
@@ -89,3 +63,29 @@ subnet 172.16.150.0 netmask 255.255.255.0{
 - traveler should be able to perform ssh keybased authentication with jump.  Traveler is a Windows box, but ssh on powershell is nearly exactly the same as - linux to include key generation.  You will need to add a new public key to authorized_keys.
 - dhcp01 should serve a pool of dhcp addresses to the LAN from .100 to .150. ✅ 
 - WKS1 should use dhcp addressing ✅ 
+
+# New boxes
+
+## Traveler
+- Replaces rw01, Windows 10 box
+
+![{41BCFABC-1D92-4557-B0AB-503637FBDC62}](https://github.com/user-attachments/assets/ac22ad58-c937-413a-b9a8-b412a2cb3225)
+
+
+## edge01
+- Replaces fw01
+
+![{60F1E1A7-3587-4655-BC29-048ECC00DB69}](https://github.com/user-attachments/assets/ab6f9a68-c026-47d6-956b-53da83c9e1e8)
+
+
+## nginx01
+- Replaces web01, Ubuntu need to learn how to set up nginx
+
+![{60C9C382-F2AA-415C-9194-6F48A1312F07}](https://github.com/user-attachments/assets/39080f74-0f10-4a5f-9b44-5002fa3899b2)
+
+
+## dhcp01
+- New box, used to give an address to wks01
+
+![{87D5E6C8-493A-46A9-896A-4BF780094235}](https://github.com/user-attachments/assets/0082f6bd-c4b6-4857-9fcc-1cedd8ad0892)
+
