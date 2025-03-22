@@ -34,17 +34,6 @@
 
 - https://documentation.ubuntu.com/server/how-to/networking/install-isc-dhcp-server/index.html
 
-## Nginx webserver
-
-- https://ubuntu.com/tutorials/install-and-configure-nginx#2-installing-nginx 
-
-`sudo apt install nginx`
-`cd /var/www/html`
-`sudo vi index.nginx-debian.html`
-
-## Deleting an agent off wazuh
-
-- https://documentation.wazuh.com/current/user-manual/agent/agent-management/remove-agents/remove.html
 
 `sudo apt install isc-dhcp-server`
 
@@ -69,6 +58,18 @@ subnet 172.16.150.0 netmask 255.255.255.0{
 `sudo systemctl restart isc-dhcp-server.service`
 
 `sudo systemctl status isc-dhcp-server.service`
+
+## Nginx webserver
+
+- https://ubuntu.com/tutorials/install-and-configure-nginx#2-installing-nginx 
+
+`sudo apt install nginx`
+`cd /var/www/html`
+`sudo vi index.nginx-debian.html`
+
+## Deleting an agent off wazuh
+
+- https://documentation.wazuh.com/current/user-manual/agent/agent-management/remove-agents/remove.html
 
 ## Setting up a passwordless login from windows10 to Linux
 
