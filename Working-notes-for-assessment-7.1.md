@@ -45,6 +45,8 @@ subnet 172.16.150.0 netmask 255.255.255.0{
 
 - https://documentation.wazuh.com/current/user-manual/agent/agent-management/remove-agents/remove.html
 
+'sudo /var/ossec/bin/manage_agents'
+
 ## Setting up a passwordless login from windows10 to Linux
 
 - Should be similiar to setting up a ssh keypair
