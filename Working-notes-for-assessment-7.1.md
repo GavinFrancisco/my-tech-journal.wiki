@@ -22,6 +22,9 @@
 ## dhcp01
 - New box, used to give an address to wks01
 
+![{87D5E6C8-493A-46A9-896A-4BF780094235}](https://github.com/user-attachments/assets/0082f6bd-c4b6-4857-9fcc-1cedd8ad0892)
+
+
 # Research tasks
 
 ## How to create, set up, and use DHCP
