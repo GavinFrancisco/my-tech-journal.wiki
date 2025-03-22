@@ -35,6 +35,8 @@
 
 - https://ubuntu.com/tutorials/install-and-configure-nginx#2-installing-nginx 
 
+`sudo apt install nginx`
+
 ## Deleting an agent off wazuh
 
 - https://documentation.wazuh.com/current/user-manual/agent/agent-management/remove-agents/remove.html
