@@ -43,6 +43,29 @@
 
 - https://documentation.wazuh.com/current/user-manual/agent/agent-management/remove-agents/remove.html
 
+`sudo apt install isc-dhcp-server`
+
+`sudo vi /etc/dhcp/dhcpd.conf`
+
+Remove the two lines of uncommented code after 'option definitions common to all supported networks'
+
+(in the file)
+
+```
+subnet 172.16.150.0 netmask 255.255.255.0{
+
+ range 172.16.150.100 172.16.150.150;
+
+ option routers 172.16.150.2;
+
+ option domain-name-servers 172.16.150.2;
+
+}
+```
+
+sudo systemctl restart isc-dhcp-server.service
+sudo systemctl status isc-dhcp-server.service
+
 ## Setting up a passwordless login from windows10 to Linux
 
 - Should be similiar to setting up a ssh keypair
