@@ -16,6 +16,9 @@
 ## nginx01
 - Replaces web01, Ubuntu need to learn how to set up nginx
 
+![{60C9C382-F2AA-415C-9194-6F48A1312F07}](https://github.com/user-attachments/assets/39080f74-0f10-4a5f-9b44-5002fa3899b2)
+
+
 ## dhcp01
 - New box, used to give an address to wks01
 
