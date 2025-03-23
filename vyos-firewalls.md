@@ -126,6 +126,27 @@ set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.4
 set firewall name WAN-to-DMZ rule 10 destination port 22
 set firewall name WAN-to-DMZ rule 10 protocol tcp
 ```
+Create the keypair in powershell, then ssh into the user 
+```
+ssh-keygen
+cat /.ssh/id_rsa.pub
+ssh 10.0.17.116
+```
+
+Now create the directory and authorized_keys
+
+```
+sudo mkdir .ssh
+cd .ssh
+sudo mkdir authorized_keys
+sudo chmod 700 /home/gavin/.ssh
+sudo chmod 600 /home/gavin/.ssh/authorized_keys
+nano key
+```
+paste the public key in the file key, save, and then try ssh again
+
+
+
 
 ![image](https://github.com/user-attachments/assets/3363c8c5-8084-4936-ab49-1bb097e31bd0)
 
