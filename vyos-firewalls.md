@@ -1,6 +1,4 @@
-![image](https://github.com/user-attachments/assets/f52349e7-c0a4-43a3-abd4-bf59a45082a2)
-
-# Fw01
+# Fw01 - midterm reset
 
 ## configure commands edge01
 ```
@@ -146,7 +144,10 @@ nano key
 paste the public key in the file key, save, and then try ssh again
 
 
+***
+# FW01
 
+![image](https://github.com/user-attachments/assets/f52349e7-c0a4-43a3-abd4-bf59a45082a2)
 
 ![image](https://github.com/user-attachments/assets/3363c8c5-8084-4936-ab49-1bb097e31bd0)
 
