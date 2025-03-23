@@ -112,6 +112,21 @@ set nat destination rule 10 translation address 172.16.50.3
 set nat destination rule 10 translation port 80
 ```
 
+## Port forwarding traveler to jump ssh
+
+```
+set nat destination rule 10 destination port 22
+set nat destination rule 10 inbound-interface eth0
+set nat destination rule 10 protocol tcp
+set nat destination rule 10 translation address 172.16.50.4
+set nat destination rule 10 translation port 22
+
+set firewall name WAN-to-DMZ rule 10 action accept
+set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.4
+set firewall name WAN-to-DMZ rule 10 destination port 22
+set firewall name WAN-to-DMZ rule 10 protocol tcp
+```
+
 ![image](https://github.com/user-attachments/assets/3363c8c5-8084-4936-ab49-1bb097e31bd0)
 
 ![image](https://github.com/user-attachments/assets/c68a4c4e-4898-4db3-87bd-95ac6a0584e1)
