@@ -2,7 +2,7 @@
 
 # Fw01
 
-configure commands edge01
+## configure commands edge01
 ```
 Network adapter 1: WAN
 Network adapter 2: DMZ
@@ -19,8 +19,8 @@ set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
 set system name-server 10.0.17.2
 ```
 
-Internet access to zones
-DMZ
+## Internet access to zones
+### DMZ
 ```
 set nat source rule 10 outbound-interface eth0
 set nat source rule 10 source address 172.16.50.0/29
@@ -29,7 +29,7 @@ commit/save
 set service dns forwarding listen-address 172.16.50.2
 set service dns forwarding allow-from 172.16.50.0/29
 ```
-LAN
+### LAN
 ```
 set nat source rule 20 outbound-interface eth0
 set nat source rule 20 source address 172.16.150.0/24
@@ -38,14 +38,14 @@ commit/save
 set service dns forwarding listen-address 172.16.150.2
 set service dns forwarding allow-from 172.16.150.0/24
 ```
-MGMT
+### MGMT
 ```
 set nat source rule 30 outbound-interface eth0
 set nat source rule 30 source address 172.16.200.0/28
 set nat source rule 30 translation address masquerade
 ```
 
-firewall segmentation
+## firewall segmentation
 ```
 set zone-policy zone WAN interface 'eth0'
 set zone-policy zone DMZ interface 'eth1'
@@ -58,44 +58,44 @@ set zone-policy zone LAN from DMZ firewall name 'DMZ-to-LAN'
 set zone-policy zone LAN from WAN firewall name 'WAN-to-LAN'
 ```
 
-Rule 1
+## Rule 1
 
-DMZ-to-LAN
+### DMZ-to-LAN
 ```
 set firewall name DMZ-to-LAN default-action 'drop'
 set firewall name DMZ-to-LAN enable-default-log
 set firewall name DMZ-to-LAN rule 1 action 'accept'
 set firewall name DMZ-to-LAN rule 1 state established 'enable'
 ```
-DMZ-to-WAN
+### DMZ-to-WAN
 ```
 set firewall name DMZ-to-WAN default-action 'drop'
 set firewall name DMZ-to-WAN enable-default-log
 set firewall name DMZ-to-WAN rule 1 action 'accept'
 set firewall name DMZ-to-WAN rule 1 state established 'enable'
 ```
-LAN-to-DMZ
+### LAN-to-DMZ
 ```
 set firewall name LAN-to-DMZ default-action 'drop'
 set firewall name LAN-to-DMZ enable-default-log
 set firewall name LAN-to-DMZ rule 1 action 'accept'
 set firewall name LAN-to-DMZ rule 1 state established 'enable'
 ```
-LAN-to-WAN
+### LAN-to-WAN
 ```
 set firewall name LAN-to-WAN default-action 'drop'
 set firewall name LAN-to-WAN enable-default-log
 set firewall name LAN-to-WAN rule 1 action 'accept'
 set firewall name LAN-to-WAN rule 1 state established 'enable'
 ```
-WAN-to-LAN
+### WAN-to-LAN
 ```
 set firewall name WAN-to-LAN default-action 'drop'
 set firewall name WAN-to-LAN enable-default-log
 set firewall name WAN-to-LAN rule 1 action 'accept'
 set firewall name WAN-to-LAN rule 1 state established 'enable'
 ```
-WAN-to-DMZ
+### WAN-to-DMZ
 ```
 set firewall name WAN-to-DMZ default-action 'drop'
 set firewall name WAN-to-DMZ enable-default-log
@@ -103,7 +103,7 @@ set firewall name WAN-to-DMZ rule 1 action 'accept'
 set firewall name WAN-to-DMZ rule 1 state established 'enable'
 ```
 
-Port forwarding traveler to nginx
+## Port forwarding traveler to nginx
 ```
 set nat destination rule 10 destination port 80
 set nat destination rule 10 inbound-rule eth0
