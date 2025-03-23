@@ -58,6 +58,51 @@ set zone-policy zone LAN from DMZ firewall name 'DMZ-to-LAN'
 set zone-policy zone LAN from WAN firewall name 'WAN-to-LAN'
 ```
 
+Rule 1
+
+DMZ-to-LAN
+```
+set firewall name DMZ-to-LAN default-action 'drop'
+set firewall name DMZ-to-LAN enable-default-log
+set firewall name DMZ-to-LAN rule 1 action 'accept'
+set firewall name DMZ-to-LAN rule 1 state established 'enable'
+```
+DMZ-to-WAN
+```
+set firewall name DMZ-to-WAN default-action 'drop'
+set firewall name DMZ-to-WAN enable-default-log
+set firewall name DMZ-to-WAN rule 1 action 'accept'
+set firewall name DMZ-to-WAN rule 1 state established 'enable'
+```
+LAN-to-DMZ
+```
+set firewall name LAN-to-DMZ default-action 'drop'
+set firewall name LAN-to-DMZ enable-default-log
+set firewall name LAN-to-DMZ rule 1 action 'accept'
+set firewall name LAN-to-DMZ rule 1 state established 'enable'
+```
+LAN-to-WAN
+```
+set firewall name LAN-to-WAN default-action 'drop'
+set firewall name LAN-to-WAN enable-default-log
+set firewall name LAN-to-WAN rule 1 action 'accept'
+set firewall name LAN-to-WAN rule 1 state established 'enable'
+```
+WAN-to-LAN
+```
+set firewall name WAN-to-LAN default-action 'drop'
+set firewall name WAN-to-LAN enable-default-log
+set firewall name WAN-to-LAN rule 1 action 'accept'
+set firewall name WAN-to-LAN rule 1 state established 'enable'
+```
+WAN-to-DMZ
+```
+set firewall name WAN-to-DMZ default-action 'drop'
+set firewall name WAN-to-DMZ enable-default-log
+set firewall name WAN-to-DMZ rule 1 action 'accept'
+set firewall name WAN-to-DMZ rule 1 state established 'enable'
+```
+
 Port forwarding traveler to nginx
 ```
 set nat destination rule 10 destination port 80
