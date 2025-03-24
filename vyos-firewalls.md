@@ -14,7 +14,6 @@ set interfaces ethernet eth1 description Gavin-DMZ
 set interfaces ethernet eth2 address 172.16.150.2/24
 set interfaces ethernet eth2 description Gavin-LAN
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
-set system name-server 10.0.17.2
 ```
 
 ## Internet access to zones
