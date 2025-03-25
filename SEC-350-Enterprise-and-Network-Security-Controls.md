@@ -21,6 +21,7 @@
 
 - [[Default passwords]]
 - [[vyos firewalls]]
+- [[vyos - configuration for firewall]]
 - [[Configuration files for all boxes]]
 - [[Working notes for assessment 7.1]]
 
