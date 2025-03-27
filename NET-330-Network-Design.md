@@ -15,3 +15,5 @@
 - [[Lab 6-2 PAT Configuration]]
 - [[Lab 6-3 NAT LAB 3- Champlain Example Lab]]
 - [[Lab 8-1 OSPF]]
+- [[Lab 9-1 Build-a-Network]]
+- [[Lab 9-2 Build-a-Network-BGP]]
