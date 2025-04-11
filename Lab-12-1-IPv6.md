@@ -29,6 +29,7 @@
 
 # Configuring IPV6 to be broadcast
 
+![{90AF9FA9-2958-460D-9CD4-32B4669CC364}](https://github.com/user-attachments/assets/016b2566-b7a8-4fee-9691-03345296c78a)
 
 # Ending results
 
