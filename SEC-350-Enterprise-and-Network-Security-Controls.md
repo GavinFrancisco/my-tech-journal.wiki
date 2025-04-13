@@ -1,5 +1,11 @@
 # Description
 
+***
+
+# Network Map
+
+![{65DE3BAE-7F48-4C14-A0FB-4A6A8FC383B6}](https://github.com/user-attachments/assets/714831ea-61b6-46eb-ba75-f9766adb9f55)
+
 
 ***
 # Virtual Machines used for testing
