@@ -17,7 +17,6 @@
 ## Networking
 
 * [[NET-330-Network Design]]
-* [[NET-215-Network Protocols]] - WIP
 
 ## Other useful commands
 
