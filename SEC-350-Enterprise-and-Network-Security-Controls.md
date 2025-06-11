@@ -43,6 +43,13 @@
 - [[Lab 6.1 - Port forwarding]]
 
 ***
+
+# Projects
+
+- [OSquery](https://github.com/JNicholls2026/SEC-350-OSQuery-Project/wiki)
+- [Remote Access](https://github.com/JNicholls2026/SEC-350-Remote-Access-Project/wiki)
+
+***
 # Third Party Tools
 
 - [[VYOS - Firewall]]
