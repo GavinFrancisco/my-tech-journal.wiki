@@ -1,5 +1,6 @@
 ## Security
 
+* [[SEC-480-Advanced Topics in Cyber Security]]
 * [[SEC-350-Enterprise and Network Security Controls]]
 * [[SEC-335-Ethical Hacking]]
 * [[SEC-260-Web and Applications Security]] - WIP
