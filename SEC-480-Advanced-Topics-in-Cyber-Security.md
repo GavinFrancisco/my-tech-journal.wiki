@@ -18,6 +18,8 @@
 
 # Command line Tools Used
 
+- [[nikto]] 
+
 ***
 
 # Third party tools
