@@ -4,7 +4,7 @@
 
 # Class Activities
 
-- Activity 2.1 - Vulnerability Scanning with Nikto 
+- [[Activity 2.1 - Vulnerability Scanning with Nikto]]
 
 ***
 
