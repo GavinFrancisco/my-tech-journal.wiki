@@ -22,3 +22,5 @@
 * [[Windows]]
 * [[Ubuntu]]
 * [[Kali]]
+
+* [[blank template]]
