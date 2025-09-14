@@ -2,7 +2,7 @@
 
 ## Capstone
 
-* [CCC-410](https://github.com/GavinFrancisco/Capstone-Wiki---CCC-410/wiki)
+* [CCC-410-Capstone](https://github.com/GavinFrancisco/Capstone-Wiki---CCC-410/wiki)
 
 ## Security
 
