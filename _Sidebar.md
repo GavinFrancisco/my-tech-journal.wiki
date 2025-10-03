@@ -7,9 +7,6 @@
 * [[SEC-480-Advanced Topics in Cyber Security]]
 * [[SEC-350-Enterprise and Network Security Controls]]
 * [[SEC-335-Ethical Hacking]]
-* [[SEC-260-Web and Applications Security]] - WIP
-* [[SEC-250-Computer & Network Security]] - WIP
-* [SEC-110-Cybersecurity Fundamentals](https://github.com/GavinFrancisco/my-tech-journal/wiki/SEC-110) - WIP
 
 ## System Administration
 
