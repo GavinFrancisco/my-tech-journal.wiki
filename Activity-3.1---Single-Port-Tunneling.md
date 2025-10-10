@@ -6,24 +6,18 @@ In this class activity, we learned about port tunneling and how we can use it fo
 
 # Working notes
 
-In some cases, for some reason, you cannot communicate directly with a service that is running on a target. This can occur when the service is bound to an interface you cannot communicate with (like 127.0.0.1). The service is inaccessible due to firewalls (firewalld) or other filtering devices (a vyos or pfsense firewall).  It is possible that you have access to another target that can access the intended victim. You just don't happen to have access to msfconsole or some of the kali built in tunneling and proxy tools.
+Now that we have our target box, we can sign into it and start a webserver. Doesn't need to be fancy, just something we can target! Once created, we can make a forwarding tunnel using the command `ssh -N -L 0.0.0.0:9111:10.0.17.200:4001 gavin.francisco@cyber.local@10.0.17.200` and doing a curl in another tab.
 
-We'll be using two kali systems as our rockie box is MIA. We'll first start up a simple website on our target, some basic html nothing special. Now usually once the website is up and running, you'll try to curl it and it will fail. That won't happen while using kali due to its permissions being lighter. However, well still run a tunnel through out local address/port (0.0.0.0:9111) through our targets IP (10.0.17.78:4001) while sshing into the box, now when we try the curl again it will show us the website! Sorry was hungry when doing this lab...
+<img width="627" height="259" alt="{2F47CE9B-C07B-4766-99A4-A934111ABA2D}" src="https://github.com/user-attachments/assets/6bf822f2-ac75-47a3-a986-171c04bf1a92" />
 
-<img width="487" height="242" alt="image" src="https://github.com/user-attachments/assets/76f08de8-0e3d-401f-92c8-cd8701931c98" />
+Our next task is creating a reverse tunnel, which we can first do by creating a listener on the box and remoting in.
 
-Next up well start a backdoor and get into the box. This next part maybe a bit confusing since they are both kali boxes and using users named gavin... Sorry!
+<img width="580" height="161" alt="{B973C884-B204-4438-A7E5-2ADDEDEF387B}" src="https://github.com/user-attachments/assets/7913dc8c-3540-4b26-80b0-eb01e1f31de8" />
 
-<img width="486" height="207" alt="image" src="https://github.com/user-attachments/assets/ebfaf9da-624a-4fa9-bbaa-95b4cb3b8574" />
+Once in the target's box, we'll create a throwaway user (throwaway2) and start a keypair. We'll now create the same user in our box, copying over the public key and creating a keychain with it. Once the keychain is paired, we will first open a new tab and start back up our webserver, then run the command `ssh -o StrictHostKeyChecking=no -T -R 7001:localhost:7890 throwaway2@10.0.17.104 -i throwaway2`. Finally we can now curl a local host and our port and get our content.
 
-Now inside the box, we can start a reverse tunnel so we can access 127.0.0.1 if the website is hosted locally. Now inside the box, you'll create a new user and a keypair on the target's system. Once created, grab the public (copy of it!) key and create a user on our main system adding that keypair to their chain. So when we try our reverse tunnel, it will see that we are trying to access our local hosted website via our second port (4001) while being access via our first port (7000). All while we get in via that burner user we created earlier. This will create us a shell that once we try to curl it via the 127.0.0.1 address and our port (7000) it will display our info.
-
-<img width="623" height="172" alt="image" src="https://github.com/user-attachments/assets/319346ed-bbfc-4189-90ca-9d021e2c896e" />
-
-
-
+<img width="750" height="300" alt="{79F4911F-FA5D-4082-A305-135F5C9796E9}" src="https://github.com/user-attachments/assets/72b80888-8d13-49b8-93ee-8071e63bc937" />
 
 ***
 
 # Trouble shooting
-I couldn't manage to get the final deliverable done but I believe that was due to us using a kali-to-kali system rather than kali-to-rockie system
