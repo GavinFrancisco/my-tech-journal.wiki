@@ -18,6 +18,7 @@
 # Labs
 
 - [[Lab 1.1 - Exploiting Bifur ]]
+- [[Target - Exploiting Boromir]]
 
 ***
 
