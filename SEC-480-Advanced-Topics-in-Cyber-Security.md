@@ -17,7 +17,7 @@
 
 # Labs
 
-- [[Target - Exploiting Bifur ]]
+- [Target - Exploiting Bifur ](https://github.com/GavinFrancisco/my-tech-journal/wiki/Target-%E2%80%90-Exploiting-Bifur)
 - [[Target - Exploiting Boromir]]
 
 ***
